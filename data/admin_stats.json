@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "site": "https://qazwsx1666-hash.github.io/",
-  "updated_at": "2026-11-28T10:31:03+09:00",
+  "updated_at": "2026-11-29T10:12:00+09:00",
   "updated_by": "10:00 색인 점검 회차",
   "ga4": {
     "connected": true,
@@ -13,12 +13,12 @@
     "tag_installed_at": "2026-11-25T23:57:16+09:00",
     "data_status": "collecting",
     "data_status_label": "수집 중",
-    "data_note": "2026-11-28 10:31 GA4에서 전일·최근 7일 수치를 확인했습니다. 전일(11-27) 활성 사용자 6명·이벤트 27·조회수 7 (11-26 27명 대비 -77.8%). 최근 7일 세션 42건 중 Direct 32·Organic Social 9·Referral 1입니다. 국가는 미국 18·한국 13·독일 1, 시/군/구는 Boardman 12·서울 8·인천 2로 미국 데이터센터 대역(Boardman 등)이 여전히 섞여 있습니다.",
+    "data_note": "2026-11-29 10:12 GA4에서 전일·최근 7일 수치를 확인했습니다. 전일(11-28) 활성 사용자 6명·이벤트 68·조회수 29(이전 기간 대비 사용자 0.0%, 이벤트 +151.9%, 조회수 +314.3%). 최근 7일(11-22~11-28) 조회수 121·활성 사용자 37·이벤트 304. 국가는 미국 18·한국 17·독일 1, 시/군/구는 Boardman 12·서울 11·인천 3으로 미국 데이터센터 대역이 여전히 섞여 있습니다. Search Console 연동 '쿼리' 리포트는 0클릭·0노출로 아직 데이터가 없습니다.",
     "report_url": "https://analytics.google.com/analytics/web/",
     "channels": [
       {
         "name": "Direct",
-        "users": 32
+        "users": 38
       },
       {
         "name": "Organic Social",
@@ -33,37 +33,49 @@
     "pages": [
       {
         "path": "/",
-        "views": 37
+        "views": 45
+      },
+      {
+        "path": "/play/",
+        "views": 10
+      },
+      {
+        "path": "/picks/",
+        "views": 8
+      },
+      {
+        "path": "/picks/kitchen-living.html",
+        "views": 7
+      },
+      {
+        "path": "/picks/health-diet.html",
+        "views": 6
+      },
+      {
+        "path": "/picks/winter-home.html",
+        "views": 6
       },
       {
         "path": "/calc/",
         "views": 6
       },
       {
-        "path": "/picks/kitchen-living.html",
-        "views": 6
-      },
-      {
-        "path": "/picks/health-diet.html",
-        "views": 5
-      },
-      {
-        "path": "/picks/winter-home.html",
-        "views": 5
-      },
-      {
-        "path": "/picks/",
+        "path": "/fortune-life/lotto.html",
         "views": 5
       },
       {
         "path": "/picks/yearend-tax.html",
+        "views": 5
+      },
+      {
+        "path": "/picks/start-alone.html",
         "views": 5
       }
     ],
     "referrers": [
       {
         "name": "(direct)",
-        "users": 32
+        "users": 38
       },
       {
         "name": "ig",
@@ -87,48 +99,48 @@
       }
     ],
     "realtime_verified_at": "2026-11-26T00:06:46+09:00",
-    "last_checked_at": "2026-11-28T10:31:00+09:00",
-    "channels_note": "세션수 기준(최근 7일 11-21~11-27). 첫 사용자 소스는 (direct) 25·facebook.com 3·ig 2·coupang 1·blog.naver.com 1·m.facebook.com 1."
+    "last_checked_at": "2026-11-29T10:12:00+09:00",
+    "channels_note": "세션수 기준(최근 7일 11-22~11-28, 세션 48). 첫 사용자 소스는 (direct) 29·facebook.com 3·ig 2·coupang 1·blog.naver.com 1·m.facebook.com 1."
   },
   "counters": {
     "source": "countapi.mileshilliard.com (visitor-stats.js 브라우저 카운터)",
     "note": "브라우저당 하루 1회 집계. 같은 사람이 여러 섹션을 보면 섹션 수만큼 중복 집계됩니다.",
-    "date": "20261128",
-    "fetched_at": "2026-11-28T10:31:03+09:00",
+    "date": "20261129",
+    "fetched_at": "2026-11-29T10:12:00+09:00",
     "sections": {
       "root": {
         "label": "포털 홈",
-        "today": 18,
-        "total": 129
+        "today": 2,
+        "total": 135
       },
       "invest": {
         "label": "재테크 계산기",
-        "today": 3,
+        "today": 0,
         "total": 19
       },
       "career": {
         "label": "직장·연봉 계산기",
-        "today": 4,
+        "today": 0,
         "total": 20
       },
       "health": {
         "label": "건강 계산기",
-        "today": 4,
+        "today": 0,
         "total": 28
       },
       "tax": {
         "label": "세금 계산기",
-        "today": 4,
+        "today": 0,
         "total": 12
       },
       "fortune": {
         "label": "운세·사주",
-        "today": 4,
-        "total": 5
+        "today": 0,
+        "total": 9
       },
       "viral": {
         "label": "심리테스트",
-        "today": 4,
+        "today": 0,
         "total": 9
       }
     },
@@ -165,13 +177,23 @@
       },
       {
         "date": "20261128",
-        "root": 18,
+        "root": 22,
         "invest": 3,
         "career": 4,
         "health": 4,
         "tax": 4,
-        "fortune": 4,
+        "fortune": 8,
         "viral": 4
+      },
+      {
+        "date": "20261129",
+        "root": 2,
+        "invest": 0,
+        "career": 0,
+        "health": 0,
+        "tax": 0,
+        "fortune": 0,
+        "viral": 0
       }
     ]
   },
@@ -179,19 +201,19 @@
     "total_urls": 61,
     "total_urls_note": "루트 사이트맵(sitemap.xml) 기준 61 URL — /finance-tools/ 7개 포함",
     "google": {
-      "indexed": 39,
-      "explored_valid": 25,
+      "indexed": 51,
+      "explored_valid": 29,
       "explored_invalid": 0,
-      "sitemap_status": "가져올 수 없음(11-28 재제출·마지막 읽은 날짜 2026.11.28·발견 0)",
+      "sitemap_status": "가져올 수 없음(11-29 재제출·마지막 읽은 날짜 2026.11.29·발견 0)",
       "clicks": 0,
-      "checked_at": "2026-11-28"
+      "checked_at": "2026-11-29"
     },
     "naver": {
       "collected": 51,
       "errors": 0,
       "restricted": 1,
-      "status": "사이트맵 등록됨 · HTTPS 리다이렉션 정상 · 사이트 진단(11-26 기준) 색인 0·수집제한 1·색인제외 0·SEO 0. 수집제한 1건은 favicon.ico 400이었고 11-28 커밋 dc396c2로 루트에 favicon.ico를 추가해 다음 수집에서 해소될 예정.",
-      "checked_at": "2026-11-28"
+      "status": "사이트맵 등록됨 · HTTPS 리다이렉션 정상 · 사이트 진단(최근 업데이트 11-27) 색인 0·수집제한 1·색인제외 0·SEO 0. 수집제한 1건은 favicon.ico HTTP 400(11-24 04:55 갱신분)이며 11-28 커밋으로 추가한 favicon.ico는 현재 HTTP 200(16.8KB) 확인. 11-29 10:06:21 favicon.ico 수집 재요청 접수.",
+      "checked_at": "2026-11-29"
     },
     "requested_total": 56,
     "requested_note": "구글 색인 생성 요청 누적 56건 (11-22 3 · 11-23 7 · 11-24 11 · 11-25 12 · 11-27 11 · 11-28 12). 11-28 회차에 대기열 17건 전부 처리 — 12건 요청, 5건은 이미 색인됨(finance-tools savings·salary·refinance·severance·housing). 대기열에는 /picks/about-affiliate.html(404)로 적혀 있었으나 실제 페이지 주소는 /about-affiliate.html이며 이 주소로 요청 완료."
@@ -201,9 +223,9 @@
       "name": "돈이 되는 노트 [DONE DAE NO]",
       "url": "https://blog.naver.com/speakdiscount",
       "account": "teaman1666 / TYPE A",
-      "post_count": 42,
-      "visitors": 57,
-      "visitors_note": "네이버 블로그 통계 기준 전일(11-27) 순방문자 57명 · 조회수 66 · 공감 8 · 댓글 1 · 이웃증감 0. 유입은 네이버 통합검색 모바일 56%·PC 20%, 블로그 모바일 10%, 메인 홈판 4%, 블로그검색 모바일 4%.",
+      "post_count": 44,
+      "visitors": 14,
+      "visitors_note": "네이버 블로그 통계 기준 전일(11-28) 순방문자 14명 · 조회수 19 · 공감 4 · 댓글 1 · 이웃증감 0. 유입은 네이버 통합검색 모바일 31.25%·블로그 모바일 18.75%·메인 홈판 12.5%, 통합검색 PC·블로그 PC·블로그검색 PC·블로그검색 모바일 각 6.25%, blogkw.co.kr 6.25%.",
       "posts": [
         {
           "title": "2026년 연말정산 환급금 미리 계산하는 법, 놓치기 쉬운 공제 체크리스트",
