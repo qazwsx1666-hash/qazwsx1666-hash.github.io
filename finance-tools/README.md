@@ -1,7 +1,7 @@
 # 계산기 허브 — 생활·금융 계산기 5종
 
 한국인이 가장 많이 찾는 생활·금융 계산기 5종을 한 페이지에 담은 **정적 웹사이트**입니다.
-2026-11-29에 메인 사이트 저장소(`qazwsx1666-hash/qazwsx1666-hash.github.io`)의 `finance-tools/`로 복원·이관했습니다. 허브·계산기 페이지는 이 폴더가 원본입니다.
+2026-11-29 복원 정리. 라이브는 프로젝트 저장소 `qazwsx1666-hash/finance-tools`가 `/finance-tools/` 경로로 서비스하고, 메인 저장소 `qazwsx1666-hash/qazwsx1666-hash.github.io`의 `finance-tools/`에도 같은 사본을 두어 저장소 안에서 링크 점검이 통과하도록 했습니다. **두 저장소의 이 폴더는 항상 같은 내용으로 유지하세요.**
 
 - 사이트: https://qazwsx1666-hash.github.io/finance-tools/
 - 구성: 순수 HTML / CSS / JavaScript (빌드 도구·프레임워크·외부 CDN 없음)
@@ -54,12 +54,12 @@ python3 -m http.server 8000
 
 ## 배포
 
-메인 사이트 저장소 루트에서 `git add finance-tools && git commit && git push` 하면
-GitHub Pages가 1~2분 안에 `https://qazwsx1666-hash.github.io/finance-tools/` 에 반영합니다.
-별도 저장소(`qazwsx1666-hash/finance-tools`)는 과거 배포본이며, 현재는 이 폴더가 기준입니다.
+이 저장소(`qazwsx1666-hash/finance-tools`)에서 `git push` 하면 GitHub Pages가 1~2분 안에
+`https://qazwsx1666-hash.github.io/finance-tools/` 에 반영합니다. 메인 사이트 저장소의 같은 폴더도 함께 갱신하세요.
 
-- 방문자 카운터는 사이트 루트의 `/visitor-stats.js` 를 불러옵니다.
-- 계산기 탭 바는 `/shell/calc.css` 를 함께 사용합니다.
+- 방문자 카운터는 이 폴더의 `visitor-stats.js` 를 불러옵니다(메인 저장소 루트의 `visitor-stats.js` 와 같은 파일).
+- 계산기 탭 바는 메인 사이트의 `/shell/calc.css` 를 함께 사용합니다.
+- 바꿀 때는 두 저장소(`finance-tools`, `qazwsx1666-hash.github.io`)의 `finance-tools/` 폴더에 함께 반영합니다.
 
 ## Google AdSense 넣는 법
 
