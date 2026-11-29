@@ -367,6 +367,9 @@ img, svg { max-width: 100%; }
 .tool-card.c3 .ico { background: var(--pink-weak); }
 .tool-card.c4 .ico { background: var(--orange-weak); }
 .tool-card.c5 .ico { background: var(--blue-weak); }
+.tool-card.c6 .ico { background: var(--orange-weak); }
+.tool-card.c7 .ico { background: var(--green-weak); }
+.tool-card.c8 .ico { background: var(--pink-weak); }
 .tool-card h2 {
   font-size: 16px;
   font-weight: 800;
