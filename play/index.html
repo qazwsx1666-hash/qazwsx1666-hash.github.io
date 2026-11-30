@@ -30,16 +30,23 @@ gtag('config', 'G-HQVLV2QSHG');
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%238b5cf6'/%3E%3Cstop offset='1' stop-color='%23ec4899'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Ctext x='32' y='45' font-size='30' font-family='-apple-system,sans-serif' font-weight='bold' fill='white' text-anchor='middle'%3E%E2%9C%A8%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="/shell/play.css?v=20261201a">
-<link rel="stylesheet" href="/assets/portal.css?v=20261201a">
-<link rel="stylesheet" href="/assets/content.css?v=20261201a">
+<link rel="stylesheet" href="/assets/portal.css?v=20261201b">
+<link rel="stylesheet" href="/assets/content.css?v=20261201b">
 <style>
   .wrap{max-width:1040px;margin:0 auto;padding:0 20px}
   @media (max-width:400px){.wrap{padding:0 16px}}
 
+  .quicknav{display:flex;gap:6px;margin:0 0 18px;overflow-x:auto;scrollbar-width:none}
+  .quicknav::-webkit-scrollbar{display:none}
+  .quicknav a{font-size:12px;font-weight:600;color:var(--ink-2);text-decoration:none;
+    background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 13px;white-space:nowrap}
+  .quicknav a:hover{border-color:rgba(124,58,237,.4);color:#7c3aed}
+
   .sec{padding-bottom:26px}
   .sec-head{display:flex;align-items:center;gap:9px;margin:4px 0 12px}
   .sec-head h2{font-size:16px;margin:0;letter-spacing:-.03em;font-weight:700}
-  .sec-head .n{font-size:11px;font-weight:600;color:var(--ink-3);letter-spacing:.02em}
+  .sec-head .n{font-size:11px;font-weight:600;color:var(--ink-3);letter-spacing:.02em;
+    background:#f1f3f7;border-radius:6px;padding:2px 6px}
   .sec-head a{margin-left:auto;display:inline-flex;align-items:center;gap:4px;
     font-size:11.5px;font-weight:600;color:var(--ink-3);text-decoration:none;white-space:nowrap}
   .sec-head a:hover{color:var(--ink)}
@@ -47,19 +54,26 @@ gtag('config', 'G-HQVLV2QSHG');
 
   .grid{display:grid;gap:10px;grid-template-columns:1fr}
   @media (min-width:680px){.grid{grid-template-columns:1fr 1fr;gap:12px}}
-  .card{display:flex;gap:13px;align-items:flex-start;background:#fff;
-    border:1px solid var(--line);border-radius:16px;padding:16px;
+  .card{position:relative;display:flex;gap:13px;align-items:flex-start;background:#fff;
+    border:1px solid var(--line);border-radius:16px;padding:14px;
     text-decoration:none;color:inherit;box-shadow:0 1px 2px rgba(11,18,32,.04);
     transition:transform .16s ease,box-shadow .16s ease,border-color .16s ease}
-  .card:hover{transform:translateY(-2px);border-color:var(--line-strong);
-    box-shadow:0 10px 26px rgba(11,18,32,.07)}
-  .card .tile{width:34px;height:34px;flex:none;border-radius:10px;background:var(--tint);
-    color:#17357d;display:grid;place-items:center}
-  .card .tile svg{width:18px;height:18px}
-  .card h3{font-size:14.5px;margin:0 0 3px;letter-spacing:-.025em;font-weight:650}
+  .card:hover{transform:translateY(-2px);border-color:rgba(124,58,237,.32);
+    box-shadow:0 14px 30px -14px rgba(76,29,149,.3)}
+  .card .cover{width:62px;height:62px;flex:none;border-radius:15px;display:grid;place-items:center;
+    color:#fff;background:linear-gradient(140deg,var(--c1,#4c1d95),var(--c2,#a855f7));
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 8px 18px -10px rgba(76,29,149,.7);
+    position:relative;overflow:hidden}
+  .card .cover::after{content:"";position:absolute;width:44px;height:44px;right:-16px;top:-16px;
+    border-radius:50%;background:rgba(255,255,255,.22)}
+  .card .cover svg{width:26px;height:26px;position:relative;z-index:1}
+  .card h3{font-size:14.5px;margin:0 0 3px;letter-spacing:-.025em;font-weight:700}
   .card p{margin:0;font-size:12px;color:var(--ink-2);line-height:1.55}
   .card .t{display:block;margin-top:7px;font-size:10.5px;font-weight:600;
     color:var(--ink-3);letter-spacing:.02em}
+  .card .badge{display:inline-block;margin-left:5px;padding:1px 5px;border-radius:5px;
+    font-size:9.5px;font-weight:800;letter-spacing:.03em;color:#fff;
+    background:linear-gradient(120deg,#7c3aed,#f472b6);vertical-align:1px}
 
   .note{border-top:1px solid var(--line);padding:18px 0 0;margin:4px 0 18px;
     font-size:12px;line-height:1.7;color:var(--ink-3)}
@@ -71,8 +85,10 @@ gtag('config', 'G-HQVLV2QSHG');
   .space-foot .sep{color:#c9ced8;margin:0 6px}
 
   @media (max-width:560px){
-    .pg-hero{padding:22px 0 16px}
-    .card{padding:14px;gap:11px}
+    .pg-hero{padding:22px 18px 20px}
+    .card{padding:12px;gap:11px}
+    .card .cover{width:52px;height:52px;border-radius:13px}
+    .card .cover svg{width:22px;height:22px}
     .card h3{font-size:13.5px}
     .card p{font-size:11.5px}
   }
@@ -82,7 +98,7 @@ gtag('config', 'G-HQVLV2QSHG');
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "심리테스트·운세 13종", "url": "https://qazwsx1666-hash.github.io/play/", "numberOfItems": 13, "itemListElement": [{"@type": "ListItem", "position": 1, "name": "에겐남·에겐녀 vs 테토남·테토녀 테스트", "url": "https://qazwsx1666-hash.github.io/viral-test/egen-teto.html"}, {"@type": "ListItem", "position": 2, "name": "직장인 생존 유형 테스트 SBTI", "url": "https://qazwsx1666-hash.github.io/viral-test/office-sbti.html"}, {"@type": "ListItem", "position": 3, "name": "연애 애착유형 테스트", "url": "https://qazwsx1666-hash.github.io/viral-test/love-type.html"}, {"@type": "ListItem", "position": 4, "name": "극한 밸런스 게임", "url": "https://qazwsx1666-hash.github.io/viral-test/balance.html"}, {"@type": "ListItem", "position": 5, "name": "1분 초간단 MBTI 테스트", "url": "https://qazwsx1666-hash.github.io/viral-test/mbti-mini.html"}, {"@type": "ListItem", "position": 6, "name": "소비 습관 테스트", "url": "https://qazwsx1666-hash.github.io/viral-test/spending-type.html"}, {"@type": "ListItem", "position": 7, "name": "멘탈 배터리 테스트", "url": "https://qazwsx1666-hash.github.io/viral-test/mental-battery.html"}, {"@type": "ListItem", "position": 8, "name": "첫인상 아우라 테스트", "url": "https://qazwsx1666-hash.github.io/viral-test/aura-type.html"}, {"@type": "ListItem", "position": 9, "name": "무료 사주 풀이", "url": "https://qazwsx1666-hash.github.io/fortune-life/saju.html"}, {"@type": "ListItem", "position": 10, "name": "오늘의 운세", "url": "https://qazwsx1666-hash.github.io/fortune-life/today-fortune.html"}, {"@type": "ListItem", "position": 11, "name": "우리 둘 궁합 테스트", "url": "https://qazwsx1666-hash.github.io/fortune-life/chemistry.html"}, {"@type": "ListItem", "position": 12, "name": "로또 6/45 번호 생성기", "url": "https://qazwsx1666-hash.github.io/fortune-life/lotto.html"}, {"@type": "ListItem", "position": 13, "name": "만 나이·디데이 계산기", "url": "https://qazwsx1666-hash.github.io/fortune-life/age-dday.html"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "포털 홈", "item": "https://qazwsx1666-hash.github.io/"}, {"@type": "ListItem", "position": 2, "name": "심리테스트·운세", "item": "https://qazwsx1666-hash.github.io/play/"}]}</script>
 </head>
-<body>
+<body class="sp-play">
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
   <symbol id="i-users" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
@@ -143,11 +159,29 @@ gtag('config', 'G-HQVLV2QSHG');
 
 <main class="wrap">
   <section class="pg-hero">
-    <p class="pg-eyebrow">Tests &amp; fortune · 13 items</p>
-    <h1 class="pg-title">1분이면 끝나는 테스트,<br>오늘의 운세까지</h1>
-    <p class="pg-lead">친구에게 보내기 좋은 심리테스트 8종과 사주·운세 5종. 로그인도 앱 설치도 없이 질문 몇 개만 고르면 끝납니다.</p>
-    <p class="pg-trust"><span>완전 무료</span><span>13종 · 평균 1~3분</span><span>응답은 브라우저에서만</span></p>
+    <div class="pg-hero-grid">
+      <div>
+        <p class="pg-eyebrow">Tests &amp; fortune · 13 items</p>
+        <h1 class="pg-title">1분이면 끝나는 테스트,<br>오늘의 운세까지</h1>
+        <p class="pg-lead">친구에게 보내기 좋은 심리테스트 8종과 사주·운세 5종. 로그인도 앱 설치도 없이 질문 몇 개만 고르면 끝납니다.</p>
+        <p class="pg-cta">
+          <a class="solid" href="#tests">심리테스트 8종 <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a href="#fortune">운세·사주 5종</a>
+        </p>
+        <p class="pg-trust"><span>완전 무료</span><span>13종 · 평균 1~3분</span><span>응답은 브라우저에서만</span></p>
+      </div>
+      <div class="pg-hero-art">
+        <img src="/assets/img/hero-play.jpg" width="1400" height="768" alt="수정구슬과 별빛으로 표현한 테스트·운세 일러스트" fetchpriority="high" decoding="async">
+      </div>
+    </div>
   </section>
+
+  <nav class="quicknav" aria-label="테스트·운세 바로가기">
+    <a href="#tests">심리테스트 8종</a>
+    <a href="#fortune">운세·사주 5종</a>
+    <a href="/viral-test/">테스트 허브</a>
+    <a href="/fortune-life/">운세 허브</a>
+  </nav>
 
   <section class="sec" id="tests" aria-labelledby="h-tests">
     <div class="sec-head">
@@ -156,52 +190,52 @@ gtag('config', 'G-HQVLV2QSHG');
     </div>
     <div class="grid">
       <a class="card" href="/viral-test/egen-teto.html">
-        <span class="tile" aria-hidden="true"><svg><use href="#i-users"/></svg></span>
+        <span class="cover" style="--c1:#5b21b6;--c2:#c084fc" aria-hidden="true"><svg><use href="#i-users"/></svg></span>
         <div><h3>에겐남·에겐녀 vs 테토남·테토녀</h3>
           <p>다정한 에겐인지 직진하는 테토인지, 비율과 찰떡 궁합까지.</p>
           <span class="t">10문항 · 약 1분</span></div>
       </a>
       <a class="card" href="/viral-test/office-sbti.html">
-        <span class="tile" aria-hidden="true"><svg><use href="#i-building"/></svg></span>
+        <span class="cover" style="--c1:#0f766e;--c2:#2dd4bf" aria-hidden="true"><svg><use href="#i-building"/></svg></span>
         <div><h3>직장인 생존 유형 SBTI</h3>
           <p>칼퇴요정부터 카페인 좀비까지, 회사에서 내 캐릭터 찾기.</p>
           <span class="t">10문항 · 약 1분</span></div>
       </a>
       <a class="card" href="/viral-test/love-type.html">
-        <span class="tile" aria-hidden="true"><svg><use href="#i-heart"/></svg></span>
+        <span class="cover" style="--c1:#be123c;--c2:#fb7185" aria-hidden="true"><svg><use href="#i-heart"/></svg></span>
         <div><h3>연애 애착유형 &amp; 썸 스타일</h3>
           <p>안정·불안·회피·혼란형 중 나는 어디일까, 연애 팁까지.</p>
           <span class="t">10문항 · 약 2분</span></div>
       </a>
       <a class="card" href="/viral-test/balance.html">
-        <span class="tile" aria-hidden="true"><svg><use href="#i-scale"/></svg></span>
+        <span class="cover" style="--c1:#b45309;--c2:#fbbf24" aria-hidden="true"><svg><use href="#i-scale"/></svg></span>
         <div><h3>한국인 극한 밸런스 게임</h3>
           <p>15개 양자택일로 고르면 선택 비율과 한 줄 드립이 나옵니다.</p>
           <span class="t">15문항 · 약 3분</span></div>
       </a>
       <a class="card" href="/viral-test/mbti-mini.html">
-        <span class="tile" aria-hidden="true"><svg><use href="#i-compass"/></svg></span>
+        <span class="cover" style="--c1:#1d4ed8;--c2:#60a5fa" aria-hidden="true"><svg><use href="#i-compass"/></svg></span>
         <div><h3>1분 초간단 MBTI</h3>
           <p>12문항으로 4개 축을 퍼센트로 뽑아 16유형 중 내 자리 찾기.</p>
           <span class="t">12문항 · 약 1분</span></div>
       </a>
       <a class="card" href="/viral-test/spending-type.html">
-        <span class="tile" aria-hidden="true"><svg><use href="#i-coin"/></svg></span>
+        <span class="cover" style="--c1:#047857;--c2:#34d399" aria-hidden="true"><svg><use href="#i-coin"/></svg></span>
         <div><h3>소비 습관 테스트</h3>
           <p>지갑 속 캐릭터 8종으로 보는 내 소비 습관과 한 달 처방.</p>
-          <span class="t">9문항 · 약 1분 30초 · NEW</span></div>
+          <span class="t">9문항 · 약 1분 30초</span><span class="badge">NEW</span></div>
       </a>
       <a class="card" href="/viral-test/mental-battery.html">
-        <span class="tile" aria-hidden="true"><svg><use href="#i-battery"/></svg></span>
+        <span class="cover" style="--c1:#7c3aed;--c2:#f472b6" aria-hidden="true"><svg><use href="#i-battery"/></svg></span>
         <div><h3>멘탈 배터리 테스트</h3>
           <p>남은 마음 잔량과 방전 유형, 회복 예상 시간까지.</p>
-          <span class="t">9문항 · 약 1분 30초 · NEW</span></div>
+          <span class="t">9문항 · 약 1분 30초</span><span class="badge">NEW</span></div>
       </a>
       <a class="card" href="/viral-test/aura-type.html">
-        <span class="tile" aria-hidden="true"><svg><use href="#i-palette"/></svg></span>
+        <span class="cover" style="--c1:#be185d;--c2:#f9a8d4" aria-hidden="true"><svg><use href="#i-palette"/></svg></span>
         <div><h3>첫인상 아우라 테스트</h3>
           <p>처음 보는 사람이 느끼는 내 분위기를 색으로 확인.</p>
-          <span class="t">9문항 · 약 1분 30초 · NEW</span></div>
+          <span class="t">9문항 · 약 1분 30초</span><span class="badge">NEW</span></div>
       </a>
     </div>
   </section>
@@ -213,31 +247,31 @@ gtag('config', 'G-HQVLV2QSHG');
     </div>
     <div class="grid">
       <a class="card" href="/fortune-life/saju.html">
-        <span class="tile" aria-hidden="true"><svg><use href="#i-star"/></svg></span>
+        <span class="cover" style="--c1:#4338ca;--c2:#818cf8" aria-hidden="true"><svg><use href="#i-star"/></svg></span>
         <div><h3>무료 사주 풀이</h3>
           <p>생년월일로 사주팔자·오행 비율·일간 성향을 풀어 드립니다.</p>
           <span class="t">사주 · 오행</span></div>
       </a>
       <a class="card" href="/fortune-life/today-fortune.html">
-        <span class="tile" aria-hidden="true"><svg><use href="#i-sun"/></svg></span>
+        <span class="cover" style="--c1:#c2410c;--c2:#fbbf24" aria-hidden="true"><svg><use href="#i-sun"/></svg></span>
         <div><h3>오늘의 운세</h3>
           <p>띠별·별자리로 총운·금전운·애정운과 행운 아이템 확인.</p>
           <span class="t">띠 · 별자리</span></div>
       </a>
       <a class="card" href="/fortune-life/chemistry.html">
-        <span class="tile" aria-hidden="true"><svg><use href="#i-rings"/></svg></span>
+        <span class="cover" style="--c1:#9f1239;--c2:#fb7185" aria-hidden="true"><svg><use href="#i-rings"/></svg></span>
         <div><h3>우리 둘 궁합 테스트</h3>
           <p>오행·띠 궁합으로 100점 만점 점수와 케미 한줄평.</p>
           <span class="t">오행 · 띠 궁합</span></div>
       </a>
       <a class="card" href="/fortune-life/lotto.html">
-        <span class="tile" aria-hidden="true"><svg><use href="#i-ball"/></svg></span>
+        <span class="cover" style="--c1:#15803d;--c2:#86efac" aria-hidden="true"><svg><use href="#i-ball"/></svg></span>
         <div><h3>로또 6/45 번호 생성기</h3>
           <p>완전 랜덤·반자동, 홀짝 밸런스와 꿈해몽 번호까지.</p>
           <span class="t">랜덤 · 반자동</span></div>
       </a>
       <a class="card" href="/fortune-life/age-dday.html">
-        <span class="tile" aria-hidden="true"><svg><use href="#i-calendar"/></svg></span>
+        <span class="cover" style="--c1:#0e7490;--c2:#67e8f9" aria-hidden="true"><svg><use href="#i-calendar"/></svg></span>
         <div><h3>만 나이 · 디데이</h3>
           <p>만 나이·띠·별자리와 100일·1000일 기념일 날짜 계산.</p>
           <span class="t">나이 · 기념일</span></div>
@@ -246,6 +280,22 @@ gtag('config', 'G-HQVLV2QSHG');
   </section>
 
   <article class="pc-art pc-home-art">
+    <div class="pc-summary">
+      <h2>3줄 요약</h2>
+      <ul>
+        <li><b>심리테스트 8종</b> — 에겐·테토부터 직장인 SBTI, 멘탈 배터리까지 9~15문항, 1~3분이면 결과가 나옵니다.</li>
+        <li><b>운세·사주 5종</b> — 사주팔자·오행, 띠·별자리 운세, 궁합, 로또 번호, 만 나이 계산.</li>
+        <li><b>저장 없음</b> — 응답과 결과는 브라우저에서만 계산되고 서버로 보내지 않습니다.</li>
+      </ul>
+    </div>
+
+    <div class="pc-stats">
+      <div><b>8종</b><span>심리테스트</span></div>
+      <div><b>5종</b><span>사주·운세</span></div>
+      <div><b>1~3분</b><span>평균 소요 시간</span></div>
+      <div><b>0원</b><span>이용 요금</span></div>
+    </div>
+
     <h2>이 테스트는 어떻게 만드나요</h2>
     <p>심리테스트 8종은 모두 <strong>같은 방식</strong>으로 만듭니다. 먼저 결과 유형을 정하고(에겐·테토, 안정·불안·회피·혼란형처럼), 그 유형을 실제 생활 장면에서 구분할 수 있는 질문을 9~15개 뽑습니다. 각 선택지에는 유형별 점수가 붙어 있고, 마지막에 점수를 더해 가장 높은 유형을 결과로 보여 줍니다. 문항 수는 짧게 끝나면서도 결과가 흔들리지 않는 선으로 맞췄습니다 — 5문항 이하는 우연에 따라 결과가 뒤집히고, 20문항을 넘으면 중간에 포기하는 분이 많아집니다.</p>
     <p>결과 문구는 자동으로 조합하지 않고 <strong>유형마다 손으로 씁니다</strong>. 기계가 만든 듯한 "당신은 훌륭한 사람입니다" 같은 문장보다, "회의에서 말하려다 타이밍을 놓치는 쪽"처럼 실제 장면을 짚어 주는 문장이 대화 소재로 낫기 때문입니다. 특정 사람이나 집단을 평가절하하는 표현은 넣지 않고, 유형 이름이 낙인처럼 읽히지 않도록 결과마다 강점과 주의점을 함께 적습니다.</p>
@@ -262,7 +312,9 @@ gtag('config', 'G-HQVLV2QSHG');
       <li><strong>결과는 저장되지 않습니다.</strong> 응답과 결과는 브라우저 안에서만 계산되고 서버로 보내지 않습니다. 친구에게 보내고 싶을 때는 결과 화면의 요약을 복사해 쓰세요.</li>
     </ul>
 
-    <h2>자주 묻는 질문</h2>
+    <details class="pc-acc">
+      <summary><span class="acc-badge">FAQ</span><span class="acc-t">자주 묻는 질문 — 회원가입·광고·결과 문구</span></summary>
+      <div class="acc-body">
     <h3>회원가입이나 앱 설치가 필요한가요?</h3>
     <p>필요 없습니다. 모든 테스트와 운세는 브라우저에서 바로 시작되고, 횟수 제한도 없습니다.</p>
     <h3>광고가 결과에 영향을 주나요?</h3>
@@ -277,7 +329,10 @@ gtag('config', 'G-HQVLV2QSHG');
       <a class="pc-card" href="/picks/"><b>생활 준비물 7개 테마</b><span>반복해서 사게 되는 물건만 골라 정리</span></a>
       <a class="pc-card" href="/editorial.html"><b>콘텐츠 제작·검수 원칙</b><span>무엇을 근거로 쓰고 어떻게 확인하는지</span></a>
     </div>
-  </article>
+  </div>
+    </details>
+    
+    </article>
 
   <section class="note">
     <p style="margin:0 0 6px"><b>재미로 보는 콘텐츠입니다.</b> 심리테스트는 의학적·심리학적 진단이 아니고, 사주·운세·궁합·꿈해몽은 전통 이론을 바탕으로 한 참고용입니다. 로또 번호 생성기는 당첨을 보장하지 않습니다.</p>

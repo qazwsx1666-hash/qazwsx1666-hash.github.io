@@ -276,10 +276,12 @@
         };
       }).filter(function (r) { return r.label; });
 
-      var out = [{
+      /* 세금 3가지 비교는 페이지 자체 막대(outSaveBars)가 이미 하므로 도넛만 더합니다. */
+      var afterNormal = taxRows.length && taxRows[0] ? taxRows[0].afterInterest : 0;
+      return [{
         type: 'donut', cls: 'viz-card viz-card--donut',
         title: '만기 수령액 구성',
-        cap: '원금과 세전 이자가 차지하는 비율입니다.',
+        cap: '원금과 세전 이자가 차지하는 비율입니다. 이자 비중이 작을수록 금리의 힘도 작다는 뜻입니다.',
         spec: {
           segments: [
             { label: '원금', value: principal, color: C.slate },
@@ -287,27 +289,9 @@
           ],
           center: { value: shortWon(principal + interest), label: '만기 수령' }
         },
-        text: '원금 ' + won(principal) + '에 이자 ' + won(interest) + '가 붙습니다.'
+        text: '원금 ' + won(principal) + '에 이자 ' + won(interest) + '가 붙습니다' +
+          (afterNormal ? ', 일반과세 세후 이자는 ' + won(afterNormal) + '입니다.' : '.')
       }];
-      if (taxRows.length) {
-        out.push({
-          type: 'bars', cls: 'viz-card',
-          title: '세금 3가지, 세후 이자 비교',
-          cap: '같은 이자에 세금만 바꾼 결과입니다. 막대가 길수록 더 받습니다.',
-          spec: {
-            items: taxRows.map(function (r, i) {
-              return {
-                label: r.label + (r.tax ? ' (세금 ' + shortWon(r.tax) + ')' : ''),
-                value: r.afterInterest,
-                text: won(r.afterInterest),
-                color: i === 0 ? C.slate : (i === 1 ? C.teal2 : C.teal)
-              };
-            })
-          },
-          text: taxRows.map(function (r) { return r.label + ' 세후 이자 ' + won(r.afterInterest); }).join(', ')
-        });
-      }
-      return out;
     },
 
     /* 대환 — 월 납입금 비교 막대 + 총이자 비교 */
@@ -407,21 +391,13 @@
       }];
     },
 
-    /* 연말정산 — 환급액 강조 도넛 + 공제 구성 */
+    /* 연말정산 — 환급액 도넛 + 세금 비교 */
     'yearend': function () {
       var refund = val('outYtRefund');
       var decided = val('outYtDecided');
       var paid = val('outYtPaid');
       if (!paid && !decided) return null;
       var isRefund = refund >= 0;
-      var parts = $$('#outYtRows tr').map(function (tr) {
-        var tds = $$('td', tr);
-        if (tds.length < 2) return null;
-        var name = tds[0].textContent.trim();
-        var v = num(tds[tds.length - 1].textContent);
-        return name && v ? { label: name, value: v } : null;
-      }).filter(Boolean).slice(0, 6);
-      var colors = [C.navy, C.navy2, C.sky, C.teal2, C.amber, C.violet];
       var out = [{
         type: 'donut', cls: 'viz-card viz-card--donut',
         title: isRefund ? '돌려받는 돈' : '더 내는 돈',
@@ -435,37 +411,45 @@
         },
         text: (isRefund ? '환급 ' : '추납 ') + won(Math.abs(refund))
       }];
-      if (parts.length >= 2) {
+      if (decided || paid) {
         out.push({
-          type: 'stack', cls: 'viz-card',
-          title: '공제 항목 구성',
-          cap: '입력한 공제 중 금액이 큰 순서입니다.',
-          spec: { segments: parts.map(function (p, i) { return { label: p.label, value: p.value, color: colors[i % colors.length] }; }) },
-          text: parts.map(function (p) { return p.label + ' ' + won(p.value); }).join(', ')
+          type: 'bars', cls: 'viz-card',
+          title: '결정세액과 기납부세액',
+          cap: '회사가 미리 뗀 세금(기납부)보다 실제 낼 세금(결정세액)이 작으면 차액이 환급됩니다.',
+          spec: {
+            items: [
+              { label: '결정세액', value: decided, color: C.navy },
+              { label: '기납부세액', value: paid, color: C.slate }
+            ]
+          },
+          text: '결정세액 ' + won(decided) + ', 기납부세액 ' + won(paid)
         });
       }
       return out;
     },
 
-    /* BMI — 구간 게이지 */
+    /* BMI — 현재 체중과 정상 범위 비교 막대 (구간 게이지는 페이지에 이미 있음) */
     'bmi': function () {
-      var v = num(txt('outBmiValue'));
-      if (!v) return null;
-      var bands = [
-        { to: 18.5, label: '저체중', color: '#cfe0fb' },
-        { to: 23, label: '정상', color: '#9fd8bf' },
-        { to: 25, label: '과체중', color: '#f6d68f' },
-        { to: 40, label: '비만', color: '#f0a9a0' }
+      var hEl = document.getElementById('inBmiHeight');
+      var wEl = document.getElementById('inBmiWeight');
+      if (!hEl || !wEl) return null;
+      var h = num(hEl.value) / 100;
+      var w = num(wEl.value);
+      if (!(h > 0.5) || !(w > 0)) return null;
+      var square = h * h;
+      var low = 18.5 * square, high = 22.9 * square, ideal = 22 * square;
+      var items = [
+        { label: '현재 체중', value: w, text: w.toFixed(1) + 'kg', color: C.navy },
+        { label: '표준체중 (BMI 22)', value: ideal, text: ideal.toFixed(1) + 'kg', color: C.teal },
+        { label: '정상 하한 (18.5)', value: low, text: low.toFixed(1) + 'kg', color: C.teal2 },
+        { label: '정상 상한 (22.9)', value: high, text: high.toFixed(1) + 'kg', color: C.teal2 }
       ];
       return [{
-        type: 'gauge', cls: 'viz-card',
-        title: 'BMI 위치',
-        cap: '대한비만학회 기준(정상 18.5~22.9, 과체중 23~24.9, 비만 25 이상)으로 표시했습니다.',
-        spec: {
-          value: v, min: 14, max: 40, minLabel: '14', maxLabel: '40',
-          markerText: v.toFixed(1), markerColor: C.navy, bands: bands
-        },
-        text: 'BMI ' + v.toFixed(1) + ' — ' + txt('outBmiGrade')
+        type: 'bars', cls: 'viz-card',
+        title: '체중을 범위로 보기',
+        cap: '같은 키에서 정상 범위가 어디까지인지, 현재 체중이 어디에 있는지 비교합니다.',
+        spec: { items: items },
+        text: '현재 ' + w.toFixed(1) + 'kg, 정상 범위 ' + low.toFixed(1) + '~' + high.toFixed(1) + 'kg'
       }];
     }
   };

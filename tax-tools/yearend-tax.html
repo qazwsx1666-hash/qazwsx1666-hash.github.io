@@ -116,10 +116,11 @@ gtag('config', 'G-HQVLV2QSHG');
 }
 </script>
 <link rel="stylesheet" href="/shell/calc.css?v=20261125a">
-<link rel="stylesheet" href="/assets/content.css?v=20261201a">
+<link rel="stylesheet" href="/assets/content.css?v=20261201b">
+<link rel="stylesheet" href="/assets/viz.css?v=20261201b">
 </head>
 
-<body>
+<body class="sp-calc">
 <a class="skip" href="#main">본문으로 바로가기</a>
 
 <header class="cbar">
@@ -304,6 +305,8 @@ gtag('config', 'G-HQVLV2QSHG');
         </div>
       </div>
 
+              <div class="viz-zone" data-viz="yearend"></div>
+
       <div class="card mt-16">
         <div class="card-head">
           <div>
@@ -338,7 +341,10 @@ gtag('config', 'G-HQVLV2QSHG');
       <p>회사는 매달 급여를 줄 때 <strong>간이세액표</strong>로 세금을 어림해서 뗍니다. 부양가족 수와 급여액만 보고 계산한 값이라, 그 사람이 카드를 얼마나 썼는지, 월세를 내는지, 연금저축에 넣었는지는 전혀 반영되지 않습니다. 그래서 1년에 한 번, 실제 공제를 모두 넣어 세금을 다시 계산하는 절차가 연말정산입니다.</p>
       <p>순서는 이렇습니다. 총급여에서 근로소득공제를 빼 <strong>근로소득금액</strong>을 구하고, 여기서 기본공제·4대보험료·신용카드 사용액 같은 <strong>소득공제</strong>를 뺍니다. 남은 금액이 과세표준이고, 여기에 6~45% 누진세율을 곱해 산출세액을 냅니다. 산출세액에서 근로소득세액공제와 월세·연금·기부금 <strong>세액공제</strong>를 빼면 결정세액이 됩니다. 결정세액이 기납부세액보다 적으면 차액이 환급되고, 많으면 2월 급여에서 더 빠집니다.</p>
 
-      <h2>소득공제와 세액공제는 다릅니다</h2>
+    <details class="pc-acc">
+      <summary><span class="acc-badge">해설</span><span class="acc-t">이어서 읽기 — 계산 기준·요율·한계</span></summary>
+      <div class="acc-body">
+<h2>소득공제와 세액공제는 다릅니다</h2>
       <p>소득공제는 세금을 매기는 기준(과세표준)을 줄이고, 세액공제는 계산이 끝난 세금에서 직접 뺍니다. 내 세율이 15%라면 소득공제 100만 원은 세금 15만 원을 줄이지만, 세액공제 100만 원은 세금 100만 원을 줄입니다. 그래서 연금저축처럼 세액공제 항목을 먼저 채우는 편이 효율이 높습니다.</p>
       <div class="table-wrap">
         <table>
@@ -368,6 +374,9 @@ gtag('config', 'G-HQVLV2QSHG');
         <li><strong>의료비·교육비</strong> — 이 계산기에는 없지만 실제 정산에서는 큰 항목입니다. 간소화 자료를 꼭 확인하세요.</li>
       </ul>
     </section>
+      </div>
+    </details>
+  
 
     <section class="card" aria-labelledby="faq-title">
       <h2 class="sec-title" id="faq-title">자주 묻는 질문</h2>
@@ -448,5 +457,6 @@ gtag('config', 'G-HQVLV2QSHG');
 
 <script src="./app.js?v=20261122a"></script>
 <script src="/visitor-stats.js" defer></script>
+<script src="/assets/viz.js?v=20261201b" defer></script>
 </body>
 </html>

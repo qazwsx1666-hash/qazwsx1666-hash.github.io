@@ -108,7 +108,8 @@ gtag('config', 'G-HQVLV2QSHG');
 }
 </script>
 <link rel="stylesheet" href="/shell/calc.css?v=20261125a">
-<link rel="stylesheet" href="/assets/content.css?v=20261201a">
+<link rel="stylesheet" href="/assets/content.css?v=20261201b">
+<link rel="stylesheet" href="/assets/viz.css?v=20261201b">
 </head>
 
 <body data-page="compound">
@@ -186,6 +187,7 @@ gtag('config', 'G-HQVLV2QSHG');
               <button type="button" class="chip" data-value="500000">50만</button>
               <button type="button" class="chip" data-value="1000000">100만</button>
             </div>
+<div class="presets" data-presets="inCmpMonthly" role="group" aria-label="월 적립액 빠른 선택"><button type="button" data-value="200000">20만</button><button type="button" data-value="300000">30만</button><button type="button" data-value="500000">50만</button><button type="button" data-value="1000000">100만</button></div>
           </div>
 
           <div class="field">
@@ -230,6 +232,7 @@ gtag('config', 'G-HQVLV2QSHG');
         </div>
 
         <div class="mt-16">
+                  <div class="viz-zone" data-viz="compound"></div>
           <div class="bar-head"><span class="name">원금과 수익의 비중</span><span class="val">최종 자산 기준</span></div>
           <div class="stack-bar" aria-hidden="true">
             <span class="seg-p" id="outCmpStackP" style="width:50%"></span>
@@ -271,7 +274,10 @@ gtag('config', 'G-HQVLV2QSHG');
       </div>
       <p>적립식은 거치식보다 계산이 한 단계 복잡합니다. 매달 넣는 돈은 넣은 시점부터 수익이 붙기 때문에, 먼저 넣은 돈일수록 오래 굴러갑니다. 월 50만 원을 20년 넣으면 원금은 1억 2천만 원이고, 연 7% 복리에서는 약 <strong>2억 5,377만 원</strong>이 됩니다. 여기에 초기 투자금 1,000만 원이 더해지면 약 2억 9,247만 원입니다. 20년 동안 원금의 두 배가 넘는 수익이 붙는 셈입니다.</p>
 
-      <h2>기간을 늘리는 것과 적립액을 늘리는 것</h2>
+    <details class="pc-acc">
+      <summary><span class="acc-badge">해설</span><span class="acc-t">이어서 읽기 — 계산 기준·요율·한계</span></summary>
+      <div class="acc-body">
+<h2>기간을 늘리는 것과 적립액을 늘리는 것</h2>
       <p>목표 금액이 정해져 있을 때 무엇을 먼저 조정해야 할지 계산기로 비교해 보세요. 월 50만 원을 10년 넣으면 연 7%에서 약 8,553만 원입니다. 같은 금액을 20년 넣으면 2억 5,377만 원, 30년이면 5억 8,473만 원이 됩니다. 적립액을 두 배로 늘리는 것보다 기간을 두 배로 늘리는 쪽이 최종 금액에서 더 큰 차이를 만드는 구간이 있습니다. 다만 기간은 되돌릴 수 없으므로, 늦게 시작했다면 적립액과 수익률로 보완해야 합니다.</p>
       <ul>
         <li><strong>10년 이하</strong> — 원금이 대부분입니다. 수익보다 적립 습관이 결과를 좌우합니다.</li>
@@ -295,6 +301,9 @@ gtag('config', 'G-HQVLV2QSHG');
       <p>복리 계산표의 초반 몇 년은 수익이 원금에 비해 작아 보입니다. 월 50만 원을 넣으면 3년째 원금은 1,800만 원이고 수익은 200만 원 안팎입니다. 이 구간에서 "효과가 없다"고 판단해 중단하면 복리는 시작되지 않습니다. 반대로 15년이 지나면 수익이 원금의 절반을 넘고, 25년이 넘으면 수익이 원금을 추월합니다. 표에서 수익이 원금을 넘는 연도를 찾아 두면, 그때까지 버티는 목표가 생깁니다.</p>
       <p>또 하나, 계산기는 수익률이 매년 일정하다고 가정합니다. 실제로는 -20%인 해와 +30%인 해가 번갈아 오고, 하락한 해에 적립을 계속하면 더 싸게 사는 효과가 생깁니다. 이 효과까지 반영하면 적립식의 실제 결과는 같은 평균 수익률의 거치식보다 나은 경우가 많습니다. 다만 하락을 버티려면 생활비와 비상금이 투자와 분리되어 있어야 합니다.</p>
     </section>
+      </div>
+    </details>
+  
 
     <section class="card" aria-labelledby="faq-title">
       <h2 class="sec-title" id="faq-title">자주 묻는 질문</h2>
@@ -364,5 +373,6 @@ gtag('config', 'G-HQVLV2QSHG');
 
 <script src="./app.js?v=20261122a"></script>
 <script src="/visitor-stats.js" defer></script>
+<script src="/assets/viz.js?v=20261201b" defer></script>
 </body>
 </html>

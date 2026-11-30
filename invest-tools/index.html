@@ -98,10 +98,33 @@ gtag('config', 'G-HQVLV2QSHG');
 }
 </script>
 <link rel="stylesheet" href="/shell/calc.css?v=20261125a">
-<link rel="stylesheet" href="/assets/content.css?v=20261201a">
+<link rel="stylesheet" href="/assets/content.css?v=20261201b">
 
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "주식·투자 계산기 5종", "url": "https://qazwsx1666-hash.github.io/invest-tools/", "numberOfItems": 5, "itemListElement": [{"@type": "ListItem", "position": 1, "name": "주식 물타기 평단가 계산기", "url": "https://qazwsx1666-hash.github.io/invest-tools/averaging.html"}, {"@type": "ListItem", "position": 2, "name": "월 배당금 100만 원 계산기", "url": "https://qazwsx1666-hash.github.io/invest-tools/dividend.html"}, {"@type": "ListItem", "position": 3, "name": "복리 적립식 투자 계산기", "url": "https://qazwsx1666-hash.github.io/invest-tools/compound.html"}, {"@type": "ListItem", "position": 4, "name": "목표 수익률·매도가·손절가 계산기", "url": "https://qazwsx1666-hash.github.io/invest-tools/yield.html"}, {"@type": "ListItem", "position": 5, "name": "ISA·연금저축 절세 계산기", "url": "https://qazwsx1666-hash.github.io/invest-tools/isa-pension.html"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "포털 홈", "item": "https://qazwsx1666-hash.github.io/"}, {"@type": "ListItem", "position": 2, "name": "주식·투자 계산기", "item": "https://qazwsx1666-hash.github.io/invest-tools/"}]}</script>
+<style>
+  /* 계산기 하위 허브 — 딥 블루 그라데이션 배너 (2026-12-01 개편) */
+  .intro.intro--band{
+    position:relative;overflow:hidden;isolation:isolate;
+    margin:16px 0 18px;padding:26px 26px 22px;border-radius:22px;color:#fff;
+    background:linear-gradient(118deg,#071733 0%,#0f2a63 44%,#1b46a8 78%,#2f6fed 100%);
+    box-shadow:0 24px 56px -34px rgba(7,13,24,.7)}
+  .intro.intro--band::before{content:"";position:absolute;z-index:-1;width:420px;height:420px;right:-130px;top:-210px;
+    border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.22),rgba(255,255,255,0) 68%)}
+  .intro.intro--band::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+    background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),
+      linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);
+    background-size:44px 44px;
+    -webkit-mask-image:radial-gradient(120% 100% at 88% 0%,#000 0%,transparent 62%);
+    mask-image:radial-gradient(120% 100% at 88% 0%,#000 0%,transparent 62%)}
+  .intro.intro--band > *{position:relative;z-index:1}
+  .intro.intro--band h1{color:#fff}
+  .intro.intro--band p{color:rgba(255,255,255,.8)}
+  .intro.intro--band .meta{color:rgba(255,255,255,.6)!important}
+  .intro.intro--band .hero-tags span{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.24);color:#fff}
+  @media (max-width:560px){.intro.intro--band{padding:22px 18px 18px;border-radius:18px;margin:12px 0 14px}
+    .intro.intro--band h1{font-size:22px}.intro.intro--band p{font-size:13px}}
+</style>
 </head>
 
 <body data-page="index">
@@ -134,7 +157,7 @@ gtag('config', 'G-HQVLV2QSHG');
 <main id="main">
   <div class="wrap">
 
-    <div class="intro">
+    <div class="intro intro--band">
       <h1>주식·투자 계산기</h1>
       <p class="lead">평단가를 얼마에 낮출지, 월 배당 100만 원을 만들려면 얼마가 필요한지, 지금 팔면 세금을 빼고 얼마가 남는지 — 매매 전에 확인해야 할 숫자를 모았습니다. 현행 수수료와 세율을 그대로 넣어 계산하고, 근거가 되는 기준까지 함께 볼 수 있습니다.</p>
       <p class="meta">완전 무료 사이트 · 입력한 값은 브라우저에서만 계산됩니다</p>
