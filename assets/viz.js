@@ -232,9 +232,12 @@
       rows.forEach(function (tr) {
         var tds = $$('td', tr);
         if (tds.length < 3) return;
-        var name = tds[0].textContent.split('\n')[0].replace(/\s+/g, ' ').trim();
+        var nameEl = tds[0].childNodes[0];
+        var name = (nameEl ? nameEl.textContent : tds[0].textContent).replace(/\s+/g, ' ').trim();
         var v = num(tds[2].textContent);
-        if (name && v > 0) parts.push({ label: name, value: v });
+        if (!name) return;
+        if (name.indexOf('합계') !== -1 || name.indexOf('실수령') !== -1) return;
+        if (v > 0) parts.push({ label: name, value: v });
       });
       var colors = [C.navy, C.navy2, C.sky, C.teal2, C.amber, C.slate];
       return [
@@ -491,7 +494,7 @@
         card.appendChild(cap);
       }
       var sr = document.createElement('p');
-      sr.className = 'visually-hidden';
+      sr.className = 'viz-sr';
       sr.textContent = ch.text || '';
       card.appendChild(sr);
     });
