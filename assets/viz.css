@@ -1,0 +1,105 @@
+/* ==========================================================================
+   생활 도구 포털 — 시각화(viz) 스타일
+   viz.js가 그리는 SVG 차트 카드와 빠른 금액 프리셋 버튼의 모양을 정의합니다.
+   계산기 공간(딥 블루)의 포인트 컬러를 따르되, 어떤 페이지에 붙여도 깨지지 않게
+   자체 변수를 먼저 선언합니다.
+   ========================================================================== */
+
+[data-viz] {
+  display: grid;
+  gap: 10px;
+  margin: 14px 0 2px;
+}
+@media (min-width: 640px) {
+  [data-viz] { grid-template-columns: repeat(auto-fit, minmax(248px, 1fr)); }
+  [data-viz] > .viz:only-child { grid-column: 1 / -1; }
+}
+
+.viz {
+  --viz-ink: #0b1220;
+  --viz-ink-2: #4b5563;
+  --viz-ink-3: #7a8494;
+  --viz-line: rgba(15, 23, 42, 0.08);
+  --viz-accent: #1d4ed8;
+  position: relative;
+  padding: 14px 15px 13px;
+  border: 1px solid var(--viz-line);
+  border-radius: 14px;
+  background: #fbfbfd;
+  overflow: hidden;
+}
+.viz-head { display: flex; align-items: center; gap: 8px; margin-bottom: 10px; }
+.viz-head b {
+  font-size: 12px; font-weight: 800; letter-spacing: -0.02em; color: var(--viz-ink);
+}
+.viz-cap {
+  margin: 9px 0 0; font-size: 11px; line-height: 1.6; color: var(--viz-ink-3);
+  letter-spacing: -0.01em;
+}
+
+/* ── 도넛 ─────────────────────────────────────────────────────────────── */
+.viz-body--donut { display: flex; justify-content: center; align-items: center; padding: 2px 0 0; }
+.viz-donut { display: block; max-width: 100%; height: auto; }
+.viz-arc { transform-box: fill-box; }
+@keyframes vizDraw { from { opacity: 0; } to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .viz-arc { animation: none !important; } }
+
+/* ── 막대 비교 ────────────────────────────────────────────────────────── */
+.viz-bar-row { margin-bottom: 11px; }
+.viz-bar-row:last-child { margin-bottom: 2px; }
+.viz-bar-head {
+  display: flex; align-items: baseline; justify-content: space-between; gap: 8px;
+  margin-bottom: 5px; font-size: 11.5px;
+}
+.viz-bar-head .nm { font-weight: 600; color: var(--viz-ink-2); }
+.viz-bar-head .vl { font-weight: 800; color: var(--viz-ink); font-variant-numeric: tabular-nums; }
+.viz-bar-track {
+  height: 9px; border-radius: 999px; background: #eef0f4; overflow: hidden;
+}
+.viz-bar-fill {
+  display: block; height: 100%; border-radius: 999px;
+  transition: width .5s cubic-bezier(.2, .7, .3, 1);
+}
+
+/* ── 누적 막대 ────────────────────────────────────────────────────────── */
+.viz-stack-bar {
+  display: flex; height: 14px; border-radius: 999px; overflow: hidden;
+  background: #eef0f4;
+}
+.viz-stack-bar i { display: block; height: 100%; transition: width .5s ease; }
+.viz-stack-bar i + i { box-shadow: inset 1px 0 0 rgba(255, 255, 255, 0.55); }
+.viz-legend {
+  display: flex; flex-wrap: wrap; gap: 3px 10px; margin-top: 9px;
+  font-size: 10.5px; color: var(--viz-ink-2);
+}
+.viz-legend span { display: inline-flex; align-items: center; gap: 4px; }
+.viz-legend i { width: 7px; height: 7px; border-radius: 2px; display: inline-block; }
+.viz-legend b { font-weight: 700; color: var(--viz-ink); font-variant-numeric: tabular-nums; }
+
+/* ── 게이지 ───────────────────────────────────────────────────────────── */
+.viz-gauge { display: block; width: 100%; height: auto; }
+
+/* ── 성장 곡선 ────────────────────────────────────────────────────────── */
+.viz-area { display: block; width: 100%; height: auto; }
+
+/* ── 빠른 금액 프리셋 ─────────────────────────────────────────────────── */
+.presets {
+  display: flex; flex-wrap: wrap; gap: 5px; margin-top: 7px;
+}
+.presets button {
+  font: inherit; font-size: 11.5px; font-weight: 600; letter-spacing: -0.01em;
+  padding: 5px 10px; border-radius: 999px; cursor: pointer;
+  color: #4b5563; background: #fff; border: 1px solid rgba(15, 23, 42, 0.1);
+  transition: border-color .14s ease, background .14s ease, color .14s ease;
+}
+.presets button:hover { border-color: rgba(29, 78, 216, 0.4); color: #1d4ed8; }
+.presets button[aria-pressed="true"] {
+  background: #edf3ff; border-color: rgba(29, 78, 216, 0.4); color: #1d4ed8; font-weight: 700;
+}
+.presets-label {
+  font-size: 10.5px; font-weight: 700; letter-spacing: .04em; color: #7a8494;
+  margin-top: 9px; display: block; text-transform: uppercase;
+}
+
+/* 결과 카드 안에서 차트가 결과 숫자와 겹치지 않게 */
+.result + [data-viz] { margin-top: 12px; }

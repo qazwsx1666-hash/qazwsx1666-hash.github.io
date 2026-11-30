@@ -150,6 +150,171 @@
   .pc-sitefoot .pc-sf-about { font-size: 11.5px; }
 }
 
+/* ==========================================================================
+   2026-12-01 시각화 컴포넌트 — 요약 카드 · 스텝 배지 · 콜아웃 · 아코디언 · 흐름도
+   텍스트 위주였던 본문에 리듬과 시각 앵커를 넣기 위한 보조 클래스입니다.
+   ========================================================================== */
+
+/* ── 3줄 요약 카드 ────────────────────────────────────────────────────── */
+.pc-summary {
+  position: relative; overflow: hidden;
+  margin: 0 0 16px; padding: 18px 20px 16px;
+  border-radius: 16px;
+  border: 1px solid var(--sp-line, rgba(23, 53, 125, 0.14));
+  background: var(--sp-grad-soft, linear-gradient(118deg, #eef2fb, #e6ecfa));
+}
+.pc-summary::before {
+  content: ""; position: absolute; right: -40px; top: -60px;
+  width: 180px; height: 180px; border-radius: 50%;
+  background: radial-gradient(circle, rgba(255,255,255,.75), rgba(255,255,255,0));
+}
+.pc-summary h2 {
+  margin: 0 0 10px; font-size: 12px !important; font-weight: 800 !important;
+  letter-spacing: 0.1em !important; text-transform: uppercase;
+  color: var(--sp-ink, #17357d);
+}
+.pc-summary ul { list-style: none; margin: 0 !important; padding: 0 !important; display: grid; gap: 8px; }
+.pc-summary li {
+  position: relative; margin: 0 !important; padding-left: 22px;
+  font-size: 13.5px !important; line-height: 1.7 !important; color: #1f2937 !important;
+}
+.pc-summary li::before {
+  content: "✓"; position: absolute; left: 0; top: 1px;
+  font-size: 12px; font-weight: 800; color: var(--sp-ink, #17357d);
+}
+.pc-summary b { color: var(--ink, #0b1220); }
+@media (max-width: 560px) { .pc-summary { padding: 15px 16px 14px; } .pc-summary li { font-size: 12.5px !important; } }
+
+/* ── 콜아웃 박스 ──────────────────────────────────────────────────────── */
+.pc-callout {
+  display: flex; gap: 11px; align-items: flex-start;
+  margin: 0 0 18px; padding: 14px 16px;
+  border-radius: 13px; border: 1px solid var(--line, rgba(15,23,42,.08));
+  background: #f8f9fb;
+}
+.pc-callout .ic-b {
+  flex: none; width: 26px; height: 26px; border-radius: 8px;
+  display: grid; place-items: center; font-size: 13px; font-weight: 800;
+  background: #fff; border: 1px solid var(--line, rgba(15,23,42,.08));
+}
+.pc-callout p { margin: 0 !important; font-size: 13px !important; line-height: 1.72 !important; color: var(--ink-2, #4b5563) !important; }
+.pc-callout p + p { margin-top: 6px !important; }
+.pc-callout b, .pc-callout strong { color: var(--ink, #0b1220); }
+.pc-callout.is-tip { background: var(--sp-tint, #eef2fb); border-color: var(--sp-line, rgba(23,53,125,.16)); }
+.pc-callout.is-tip .ic-b { background: #fff; color: var(--sp-ink, #17357d); }
+.pc-callout.is-warn { background: #fff8ed; border-color: rgba(180, 83, 9, 0.22); }
+.pc-callout.is-warn .ic-b { background: #fff; color: #b45309; }
+.pc-callout.is-good { background: #f0faf5; border-color: rgba(15, 118, 110, 0.22); }
+.pc-callout.is-good .ic-b { background: #fff; color: #0f766e; }
+
+/* ── 번호 스텝 목록 ───────────────────────────────────────────────────── */
+.pc-steps { list-style: none; margin: 0 0 18px !important; padding: 0 !important; counter-reset: stp; display: grid; gap: 9px; }
+.pc-steps > li {
+  position: relative; margin: 0 !important; padding: 12px 14px 12px 46px !important;
+  border-radius: 12px; background: #f9fafc; border: 1px solid var(--line-soft, rgba(15,23,42,.055));
+  font-size: 13.5px !important; line-height: 1.72 !important; color: #2b3444 !important;
+}
+.pc-steps > li::before {
+  counter-increment: stp; content: counter(stp);
+  position: absolute; left: 12px; top: 11px;
+  width: 22px; height: 22px; border-radius: 50%;
+  display: grid; place-items: center;
+  font-size: 11px; font-weight: 800; color: #fff;
+  background: var(--sp-b, #17357d);
+}
+.pc-steps > li b:first-child, .pc-steps > li strong:first-child { display: inline; }
+
+/* ── 흐름도(가로 단계) ────────────────────────────────────────────────── */
+.pc-flow {
+  display: flex; flex-wrap: wrap; gap: 6px; align-items: stretch;
+  margin: 0 0 18px; padding: 14px; border-radius: 14px;
+  background: #f8f9fb; border: 1px solid var(--line, rgba(15,23,42,.08));
+}
+.pc-flow .fl {
+  flex: 1 1 auto; min-width: 96px; position: relative;
+  padding: 10px 11px; border-radius: 10px; background: #fff;
+  border: 1px solid var(--line, rgba(15,23,42,.08));
+  font-size: 11.5px; line-height: 1.5; color: var(--ink-2, #4b5563);
+}
+.pc-flow .fl b { display: block; font-size: 12px; font-weight: 700; color: var(--ink, #0b1220); margin-bottom: 2px; }
+.pc-flow .fl em { display: block; font-style: normal; font-size: 10px; font-weight: 800; letter-spacing: .08em; color: var(--sp-ink, #17357d); margin-bottom: 4px; }
+.pc-flow .fl:not(:last-child)::after {
+  content: "→"; position: absolute; right: -8px; top: 50%; transform: translateY(-50%);
+  font-size: 11px; color: var(--line-strong, rgba(15,23,42,.3)); z-index: 2;
+}
+@media (max-width: 620px) {
+  .pc-flow { gap: 5px; padding: 10px; }
+  .pc-flow .fl { min-width: 78px; padding: 8px 9px; font-size: 10.5px; }
+  .pc-flow .fl:not(:last-child)::after { display: none; }
+}
+
+/* ── 접기/펼치기 아코디언 (긴 설명 블록 정리용) ────────────────────────── */
+.pc-acc {
+  margin: 0 0 16px; border: 1px solid var(--line, rgba(15,23,42,.08));
+  border-radius: 14px; background: #fff; overflow: hidden;
+}
+.pc-acc > summary {
+  display: flex; align-items: center; gap: 10px;
+  padding: 14px 16px; cursor: pointer; list-style: none;
+  font-size: 13.5px; font-weight: 700; color: var(--ink, #0b1220);
+  letter-spacing: -0.02em; background: #fafbfc;
+  transition: background .16s ease;
+}
+.pc-acc > summary::-webkit-details-marker { display: none; }
+.pc-acc > summary:hover { background: #f4f6f9; }
+.pc-acc > summary::after {
+  content: "+"; margin-left: auto; font-size: 15px; font-weight: 600;
+  color: var(--ink-3, #7a8494); line-height: 1;
+}
+.pc-acc[open] > summary::after { content: "−"; }
+.pc-acc > summary .acc-badge {
+  flex: none; font-size: 10px; font-weight: 800; letter-spacing: .08em;
+  padding: 3px 7px; border-radius: 6px;
+  color: var(--sp-ink, #17357d); background: var(--sp-tint, #eef2fb);
+}
+.pc-acc > summary span.acc-t {
+  min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+}
+.pc-acc .acc-body { padding: 4px 16px 8px; border-top: 1px solid var(--line-soft, rgba(15,23,42,.055)); }
+.pc-acc .acc-body > *:first-child { margin-top: 14px; }
+.pc-acc .acc-body h2 { font-size: 15px; margin: 18px 0 8px; }
+.pc-acc .acc-body h3 { font-size: 14px; margin: 16px 0 6px; }
+.pc-acc .acc-body p, .pc-acc .acc-body li { font-size: 13.5px; }
+
+/* ── 이미지(피규어) ──────────────────────────────────────────────────── */
+.pc-figure { margin: 0 0 18px; }
+.pc-figure img {
+  display: block; width: 100%; height: auto; border-radius: 14px;
+  border: 1px solid var(--line, rgba(15,23,42,.08));
+  background: #f1f3f7;
+}
+.pc-figure figcaption {
+  margin-top: 7px; font-size: 11.5px; color: var(--ink-3, #7a8494); line-height: 1.6;
+}
+
+/* ── 숫자 요약 그리드 ─────────────────────────────────────────────────── */
+.pc-stats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin: 0 0 18px; }
+@media (min-width: 700px) { .pc-stats { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.pc-stats div {
+  padding: 12px 13px; border-radius: 12px; background: #f8f9fb;
+  border: 1px solid var(--line-soft, rgba(15,23,42,.055));
+}
+.pc-stats b {
+  display: block; font-size: 17px; font-weight: 800; letter-spacing: -0.03em;
+  color: var(--sp-ink, #17357d); font-variant-numeric: tabular-nums;
+}
+.pc-stats span { display: block; margin-top: 2px; font-size: 11px; color: var(--ink-3, #7a8494); line-height: 1.5; }
+
+/* ── 본문 안 카드형 링크에 썸네일 ─────────────────────────────────────── */
+.pc-index a.has-art { display: flex; gap: 12px; align-items: flex-start; padding: 12px; }
+.pc-index a.has-art .thumb {
+  flex: none; width: 68px; height: 52px; border-radius: 10px; overflow: hidden;
+  background: var(--tint, #f1f3f7); border: 1px solid var(--line, rgba(15,23,42,.08));
+}
+.pc-index a.has-art .thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.pc-index a.has-art .tx { min-width: 0; }
+@media (max-width: 420px) { .pc-index a.has-art .thumb { width: 56px; height: 44px; } }
+
 /* ── 하위 페이지 푸터에 붙는 사이트 안내 링크 한 줄 ───────────────────── */
 .pc-flinks {
   display: flex; flex-wrap: wrap; gap: 3px 5px;

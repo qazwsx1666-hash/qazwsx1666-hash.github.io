@@ -43,12 +43,13 @@ gtag('config', 'G-HQVLV2QSHG');
     .pc-home-art{padding:18px 16px}
   }
   .pc-home-art{margin-top:4px}
+  .pg-hero-art{display:none}
 </style>
 
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "생활 도구 포털", "alternateName": "생활·금융 계산기 허브", "url": "https://qazwsx1666-hash.github.io/", "inLanguage": "ko-KR", "description": "생활·금융 계산기 25종, 심리테스트·운세 13종, 생활 준비물 큐레이션과 생활 금융 가이드를 모은 무료 도구 포털", "publisher": {"@type": "Organization", "name": "생활 도구 포털", "url": "https://qazwsx1666-hash.github.io/", "email": "qazwsx1666@gmail.com"}, "dateModified": "2026-12-01"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "생활 도구 세 공간", "url": "https://qazwsx1666-hash.github.io/", "numberOfItems": 3, "itemListElement": [{"@type": "ListItem", "position": 1, "name": "생활·금융 계산기 25종", "url": "https://qazwsx1666-hash.github.io/calc/"}, {"@type": "ListItem", "position": 2, "name": "심리테스트·운세 13종", "url": "https://qazwsx1666-hash.github.io/play/"}, {"@type": "ListItem", "position": 3, "name": "생활 준비물 추천템 7개 테마", "url": "https://qazwsx1666-hash.github.io/picks/"}]}</script>
 </head>
-<body>
+<body class="sp-portal">
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
   <symbol id="i-grid" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
@@ -89,62 +90,101 @@ gtag('config', 'G-HQVLV2QSHG');
 <main>
   <div class="pg-wrap">
     <section class="pg-hero">
-      <p class="pg-eyebrow">Utility portal · 61 pages</p>
-      <h1 class="pg-title">오늘 필요한 도구,<br>세 곳 중에서 고르세요</h1>
-      <p class="pg-lead">계산기 25종, 테스트·운세 13종, 추천템 7개 테마와 읽을거리까지.<br>로그인도 설치도 없이 바로 씁니다.</p>
-      <p class="pg-trust"><span>완전 무료</span><span>회원가입 없음</span><span>입력값은 브라우저에서만 처리</span></p>
+      <div class="pg-hero-grid">
+        <div>
+          <p class="pg-eyebrow">Utility portal · 61 pages</p>
+          <h1 class="pg-title">오늘 필요한 도구,<br>세 곳 중에서 고르세요</h1>
+          <p class="pg-lead">계산기 25종, 테스트·운세 13종, 추천템 7개 테마와 읽을거리까지.<br>로그인도 설치도 없이 바로 씁니다.</p>
+          <p class="pg-cta">
+            <a class="solid" href="/calc/">계산기부터 열기 <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            <a href="/play/">테스트 해보기</a>
+          </p>
+          <p class="pg-trust"><span>완전 무료</span><span>회원가입 없음</span><span>입력값은 브라우저에서만 처리</span></p>
+        </div>
+        <div class="pg-hero-art">
+          <img src="/assets/img/hero-portal.jpg" width="1400" height="679" alt="계산기와 동전, 차트를 표현한 3D 일러스트" fetchpriority="high" decoding="async">
+        </div>
+      </div>
     </section>
 
     <ul class="pg-doors">
       <li>
-        <a class="pg-door" href="/calc/">
-          <span class="pg-door-top">
-            <span class="pg-door-label">01 · Financial tools</span>
-            <span class="pg-tile" aria-hidden="true"><svg><use href="#i-calc"/></svg></span>
+        <a class="pg-door pg-door--calc" href="/calc/">
+          <span class="pg-door-art" aria-hidden="true">
+            <img src="/assets/img/door-calc.jpg" width="760" height="608" alt="" loading="lazy" decoding="async">
+            <span class="pg-door-num">01</span>
+            <span class="pg-door-ic"><svg><use href="#i-calc"/></svg></span>
           </span>
-          <h2>생활·금융 계산기</h2>
-          <p class="pg-door-desc">예적금·연봉·세금·건강까지 계산 25종</p>
-          <span class="pg-door-foot">
-            <span class="pg-door-count">25종 계산기</span>
-            <span class="pg-arrow" aria-hidden="true"><svg><use href="#i-arrow"/></svg></span>
-          </span>
-        </a>
-      </li>
-      <li>
-        <a class="pg-door" href="/play/">
-          <span class="pg-door-top">
-            <span class="pg-door-label">02 · Tests &amp; fortune</span>
-            <span class="pg-tile" aria-hidden="true"><svg><use href="#i-compass"/></svg></span>
-          </span>
-          <h2>심리테스트·운세</h2>
-          <p class="pg-door-desc">1분 테스트부터 사주·궁합·로또까지</p>
-          <span class="pg-door-foot">
-            <span class="pg-door-count">13종 테스트</span>
-            <span class="pg-arrow" aria-hidden="true"><svg><use href="#i-arrow"/></svg></span>
+          <span class="pg-door-body">
+            <h2>생활·금융 계산기</h2>
+            <p class="pg-door-desc">예적금·연봉·세금·건강까지 계산 25종</p>
+            <span class="pg-door-tags"><span>실수령액</span><span>예적금 이자</span><span>연말정산</span><span>BMI</span></span>
+            <span class="pg-door-foot">
+              <span class="pg-door-count">25종 계산기</span>
+              <span class="pg-arrow" aria-hidden="true"><svg><use href="#i-arrow"/></svg></span>
+            </span>
           </span>
         </a>
       </li>
       <li>
-        <a class="pg-door" href="/picks/">
-          <span class="pg-door-top">
-            <span class="pg-door-label">03 · Curated picks</span>
-            <span class="pg-tile" aria-hidden="true"><svg><use href="#i-tag"/></svg></span>
+        <a class="pg-door pg-door--play" href="/play/">
+          <span class="pg-door-art" aria-hidden="true">
+            <img src="/assets/img/door-play.jpg" width="760" height="950" alt="" loading="lazy" decoding="async">
+            <span class="pg-door-num">02</span>
+            <span class="pg-door-ic"><svg><use href="#i-compass"/></svg></span>
           </span>
-          <h2>가성비 추천템</h2>
-          <p class="pg-door-desc">실제로 살 것만 골라 둔 7개 테마</p>
-          <span class="pg-door-foot">
-            <span class="pg-door-count">7개 테마</span>
-            <span class="pg-arrow" aria-hidden="true"><svg><use href="#i-arrow"/></svg></span>
+          <span class="pg-door-body">
+            <h2>심리테스트·운세</h2>
+            <p class="pg-door-desc">1분 테스트부터 사주·궁합·로또까지</p>
+            <span class="pg-door-tags"><span>에겐·테토</span><span>직장인 SBTI</span><span>사주</span><span>로또</span></span>
+            <span class="pg-door-foot">
+              <span class="pg-door-count">13종 테스트</span>
+              <span class="pg-arrow" aria-hidden="true"><svg><use href="#i-arrow"/></svg></span>
+            </span>
+          </span>
+        </a>
+      </li>
+      <li>
+        <a class="pg-door pg-door--picks" href="/picks/">
+          <span class="pg-door-art" aria-hidden="true">
+            <img src="/assets/img/door-picks.jpg" width="760" height="608" alt="" loading="lazy" decoding="async">
+            <span class="pg-door-num">03</span>
+            <span class="pg-door-ic"><svg><use href="#i-tag"/></svg></span>
+          </span>
+          <span class="pg-door-body">
+            <h2>가성비 추천템</h2>
+            <p class="pg-door-desc">실제로 살 것만 골라 둔 7개 테마</p>
+            <span class="pg-door-tags"><span>겨울 집안</span><span>주방</span><span>건강</span><span>연말정산</span></span>
+            <span class="pg-door-foot">
+              <span class="pg-door-count">7개 테마</span>
+              <span class="pg-arrow" aria-hidden="true"><svg><use href="#i-arrow"/></svg></span>
+            </span>
           </span>
         </a>
       </li>
     </ul>
 
     <article class="pc-art pc-home-art">
+      <div class="pc-summary">
+        <h2>3줄 요약</h2>
+        <ul>
+          <li><b>계산기 25종</b> — 연봉 실수령액부터 연말정산·취득세·BMI까지, 결과를 차트와 함께 바로 보여 줍니다.</li>
+          <li><b>테스트·운세 13종</b> — 1~3분이면 끝나는 심리테스트와 사주·궁합·로또. 친구에게 보내기 좋은 결과 요약을 제공합니다.</li>
+          <li><b>추천템·가이드</b> — 반복해서 사게 되는 물건 7개 테마와, 계산기 결과를 생활에 옮기는 해설 6편.</li>
+        </ul>
+      </div>
+
       <h2>이 사이트는 무엇을 하는 곳인가요</h2>
       <p>생활 도구 포털은 일상에서 <strong>돈과 시간이 오가는 순간에 필요한 계산</strong>을 모아 둔 무료 도구 사이트입니다. 예적금 이자를 세후로 비교하거나, 연봉에서 세금·4대보험을 뺀 실수령액을 확인하거나, 대출을 갈아타면 손해인지 따져볼 때 창구에 가지 않고 바로 쓸 수 있도록 만들었습니다.</p>
       <p>계산기는 결과만 보여 주고 끝나지 않습니다. 계산식이 왜 그렇게 되는지, 어떤 조건이 반영되지 않았는지, 실제 계약이나 신고 전에 무엇을 더 확인해야 하는지를 같은 페이지에 적어 두었습니다. 테스트와 운세는 대화 소재와 자기 점검용이고, 추천템은 생활에서 반복해서 사게 되는 물건을 테마별로 정리한 목록입니다.</p>
       <p>모든 계산은 이용자의 브라우저 안에서 이뤄집니다. 입력한 금액·나이·체중 같은 값을 서버로 보내지 않고 저장하지도 않아서, 회원가입이나 개인정보 입력 동의 절차가 없습니다.</p>
+
+      <div class="pc-stats">
+        <div><b>25종</b><span>생활·금융 계산기</span></div>
+        <div><b>13종</b><span>심리테스트·운세</span></div>
+        <div><b>7개</b><span>생활 준비물 테마</span></div>
+        <div><b>6편</b><span>생활 금융 가이드</span></div>
+      </div>
 
       <h2>만드는 기준 세 가지</h2>
       <div class="pc-grid pc-3">
@@ -167,17 +207,22 @@ gtag('config', 'G-HQVLV2QSHG');
 
       <h2>읽어두면 좋은 글</h2>
       <div class="pc-index pc-2">
-        <a href="/guides/yearend-tax-prep.html"><span class="pc-tag">가이드 · 세금</span><b>연말정산, 12월에 미리 준비하는 순서</b><span>소득공제와 세액공제의 차이, 12월에 끝내야 하는 일</span></a>
-        <a href="/guides/first-salary-plan.html"><span class="pc-tag">가이드 · 돈 관리</span><b>첫 월급, 어디에 얼마를 둘까</b><span>실수령액 확인부터 비상금·절세 계좌까지</span></a>
-        <a href="/guides/home-purchase-cost.html"><span class="pc-tag">가이드 · 부동산</span><b>집 살 때 계산기 밖에서 새는 돈</b><span>취득세·중개보수·등기·이사 비용</span></a>
-        <a href="/guides/deposit-rate-compare.html"><span class="pc-tag">가이드 · 금융</span><b>예적금 금리, 세후로 비교하는 법</b><span>3.5% 일반과세와 3.0% 비과세 중 유리한 쪽</span></a>
+        <a class="has-art" href="/guides/yearend-tax-prep.html"><span class="thumb"><img src="/assets/img/guide-tax.jpg" width="960" height="960" alt="" loading="lazy" decoding="async"></span><span class="tx"><span class="pc-tag">가이드 · 세금</span><b>연말정산, 12월에 미리 준비하는 순서</b><span>소득공제와 세액공제의 차이, 12월에 끝내야 하는 일</span></span></a>
+        <a class="has-art" href="/guides/first-salary-plan.html"><span class="thumb"><img src="/assets/img/guide-salary.jpg" width="960" height="768" alt="" loading="lazy" decoding="async"></span><span class="tx"><span class="pc-tag">가이드 · 돈 관리</span><b>첫 월급, 어디에 얼마를 둘까</b><span>실수령액 확인부터 비상금·절세 계좌까지</span></span></a>
+        <a class="has-art" href="/guides/home-purchase-cost.html"><span class="thumb"><img src="/assets/img/guide-home.jpg" width="960" height="960" alt="" loading="lazy" decoding="async"></span><span class="tx"><span class="pc-tag">가이드 · 부동산</span><b>집 살 때 계산기 밖에서 새는 돈</b><span>취득세·중개보수·등기·이사 비용</span></span></a>
+        <a class="has-art" href="/guides/deposit-rate-compare.html"><span class="thumb"><img src="/assets/img/guide-deposit.jpg" width="960" height="960" alt="" loading="lazy" decoding="async"></span><span class="tx"><span class="pc-tag">가이드 · 금융</span><b>예적금 금리, 세후로 비교하는 법</b><span>3.5% 일반과세와 3.0% 비과세 중 유리한 쪽</span></span></a>
       </div>
       <p><a href="/guides/">가이드 6편 전체 보기 →</a></p>
 
-      <h2>운영 안내</h2>
-      <p>이 사이트는 금융기관 창구에서 일하는 개인이 운영합니다. 창구에서 반복해서 듣는 질문을 계산기로 정리해 두면 좋겠다고 생각해 2026년 11월에 문을 열었고, 지금은 계산기 25종과 테스트·운세 13종, 추천템 7개 테마를 운영하고 있습니다.</p>
-      <p>운영 비용은 두 가지로 충당합니다. 페이지 일부에 표시되는 <strong>Google AdSense 광고</strong>와, 추천템 페이지의 <strong>쿠팡 파트너스 제휴 링크</strong>입니다. 제휴 링크를 통해 구매하셔도 결제 금액은 달라지지 않으며, 광고나 수수료 때문에 계산 결과나 평가를 바꾸지 않습니다. 자세한 내용은 <a href="/about-affiliate.html">제휴 고지</a>와 <a href="/about.html">사이트 소개</a>에 있습니다.</p>
-      <p>계산 오류나 바뀐 요율을 발견하시면 <a href="/contact.html">문의 페이지</a>로 알려 주세요. 확인 후 고치고 기록을 남깁니다.</p>
+      <details class="pc-acc">
+        <summary><span class="acc-badge">운영</span><span class="acc-t">운영 안내 · 광고와 제휴 고지</span></summary>
+        <div class="acc-body">
+          <p>이 사이트는 금융기관 창구에서 일하는 개인이 운영합니다. 창구에서 반복해서 듣는 질문을 계산기로 정리해 두면 좋겠다고 생각해 2026년 11월에 문을 열었고, 지금은 계산기 25종과 테스트·운세 13종, 추천템 7개 테마를 운영하고 있습니다.</p>
+          <p>운영 비용은 두 가지로 충당합니다. 페이지 일부에 표시되는 <strong>Google AdSense 광고</strong>와, 추천템 페이지의 <strong>쿠팡 파트너스 제휴 링크</strong>입니다. 제휴 링크를 통해 구매하셔도 결제 금액은 달라지지 않으며, 광고나 수수료 때문에 계산 결과나 평가를 바꾸지 않습니다. 자세한 내용은 <a href="/about-affiliate.html">제휴 고지</a>와 <a href="/about.html">사이트 소개</a>에 있습니다.</p>
+          <p>계산 오류나 바뀐 요율을 발견하시면 <a href="/contact.html">문의 페이지</a>로 알려 주세요. 확인 후 고치고 기록을 남깁니다.</p>
+        </div>
+      </details>
+
       <p class="pc-note"><b>안내</b> — 계산 결과는 참고용 추정치입니다. 실제 세액·수령액은 개인 조건과 기관 기준에 따라 달라질 수 있으니, 계약·신고 전에는 해당 기관의 최신 안내를 확인하세요. 테스트·운세 콘텐츠는 재미와 자기 점검을 위한 것이며 미래를 보장하지 않습니다.</p>
     </article>
   </div>
