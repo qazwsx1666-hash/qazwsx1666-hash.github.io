@@ -9,9 +9,12 @@
   --ink-3: #8b95a1;
   --line: #eef1f4;
   --line-2: #e5e8eb;
-  --blue: #3182f6;
-  --blue-dark: #1b64da;
-  --blue-weak: #eef5ff;
+  /* 2026-12-01 추천템 공간 포인트 컬러: 웜 에메랄드 + 테라코타 */
+  --blue: #0f766e;
+  --blue-dark: #0b5f59;
+  --blue-weak: #ecf8f3;
+  --terracotta: #c9763c;
+  --terracotta-weak: #fdf1e8;
   --tint: #f2f4f6;
   --red: #f04452;
   --radius: 18px;
@@ -190,3 +193,10 @@ footer.site-footer { border-top: 1px solid var(--line); padding: 26px 0 34px; fo
 .foot-line .dot { color: #d1d6db; }
 .copy { margin-top: 10px; font-size: 12px; color: var(--ink-3); }
 .stamp { margin-top: 6px; font-size: 11.5px; color: #b0b8c1; }
+
+/* 추천템 공간 포인트 (2026-12-01) — 가격·강조에 테라코타를 보조로 사용 */
+.price, .price strong { color: #191f28; }
+.badge-new, .tag-hot {
+  color: #9a4b13; background: var(--terracotta-weak, #fdf1e8);
+  border-color: rgba(201, 118, 60, .28);
+}
