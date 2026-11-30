@@ -91,9 +91,13 @@
 .pc-num { font-variant-numeric: tabular-nums; white-space: nowrap; }
 
 .pc-note {
-  margin: 0 0 18px; padding: 13px 15px; border-radius: 12px;
-  background: #f1f3f7; font-size: 12.5px; line-height: 1.7; color: var(--ink-2, #4b5563);
+  position: relative;
+  margin: 0 0 18px; padding: 14px 16px 14px 17px; border-radius: 0 12px 12px 0;
+  border-left: 3px solid var(--sp-b, #17357d);
+  background: var(--sp-tint, #f1f3f7);
+  font-size: 13px; line-height: 1.75; color: #2b3444;
 }
+.pc-art .pc-note b:first-child { display: block; margin-bottom: 3px; color: var(--sp-ink, #17357d); }
 .pc-note b { color: var(--ink, #0b1220); }
 
 /* ── 목록·카드 ────────────────────────────────────────────────────────── */
