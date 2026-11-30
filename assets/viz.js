@@ -292,7 +292,7 @@
           ],
           center: { value: shortWon(principal + interest), label: '만기 수령' }
         },
-        text: '원금 ' + won(principal) + '에 이자 ' + won(interest) + '가 붙습니다' +
+        text: '원금 ' + won(principal) + ' + 세전 이자 ' + won(interest) + ' = 만기 ' + won(principal + interest) +
           (afterNormal ? ', 일반과세 세후 이자는 ' + won(afterNormal) + '입니다.' : '.')
       }];
     },
@@ -305,7 +305,7 @@
       var cmp = $$('#outLoanCompare tr').map(function (tr) {
         return $$('td', tr).map(function (td) { return td.textContent.trim(); });
       });
-      var interestRow = cmp.filter(function (r) { return r[0] && r[0].indexOf('이자') !== -1; })[0];
+      var interestRow = cmp.filter(function (r) { return r[0] && r[0].indexOf('총 이자') !== -1; })[0];
       var items = [
         { label: '지금 대출', value: oldPay, color: C.slate },
         { label: '갈아탄 뒤', value: newPay, color: C.teal }
