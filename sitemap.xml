@@ -2,13 +2,27 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://qazwsx1666-hash.github.io/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <!-- 공간 허브 (2026-11-25 신설) -->
-  <url><loc>https://qazwsx1666-hash.github.io/calc/</loc><lastmod>2026-11-25</lastmod><priority>1.0</priority></url>
-  <url><loc>https://qazwsx1666-hash.github.io/play/</loc><lastmod>2026-11-29</lastmod><priority>1.0</priority></url>
+  <url><loc>https://qazwsx1666-hash.github.io/calc/</loc><lastmod>2026-12-01</lastmod><priority>1.0</priority></url>
+  <url><loc>https://qazwsx1666-hash.github.io/play/</loc><lastmod>2026-12-01</lastmod><priority>1.0</priority></url>
+  <!-- 사이트 안내·정책·가이드 (2026-12-01 신설) -->
+  <url><loc>https://qazwsx1666-hash.github.io/guides/</loc><lastmod>2026-12-01</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://qazwsx1666-hash.github.io/guides/yearend-tax-prep.html</loc><lastmod>2026-12-01</lastmod><priority>0.8</priority></url>
+  <url><loc>https://qazwsx1666-hash.github.io/guides/first-salary-plan.html</loc><lastmod>2026-12-01</lastmod><priority>0.8</priority></url>
+  <url><loc>https://qazwsx1666-hash.github.io/guides/home-purchase-cost.html</loc><lastmod>2026-12-01</lastmod><priority>0.8</priority></url>
+  <url><loc>https://qazwsx1666-hash.github.io/guides/deposit-rate-compare.html</loc><lastmod>2026-12-01</lastmod><priority>0.8</priority></url>
+  <url><loc>https://qazwsx1666-hash.github.io/guides/leave-and-severance.html</loc><lastmod>2026-12-01</lastmod><priority>0.8</priority></url>
+  <url><loc>https://qazwsx1666-hash.github.io/guides/health-numbers.html</loc><lastmod>2026-12-01</lastmod><priority>0.8</priority></url>
+  <url><loc>https://qazwsx1666-hash.github.io/about.html</loc><lastmod>2026-12-01</lastmod><priority>0.6</priority></url>
+  <url><loc>https://qazwsx1666-hash.github.io/editorial.html</loc><lastmod>2026-12-01</lastmod><priority>0.6</priority></url>
+  <url><loc>https://qazwsx1666-hash.github.io/contact.html</loc><lastmod>2026-12-01</lastmod><priority>0.5</priority></url>
+  <url><loc>https://qazwsx1666-hash.github.io/changelog.html</loc><lastmod>2026-12-01</lastmod><priority>0.6</priority></url>
+  <url><loc>https://qazwsx1666-hash.github.io/privacy.html</loc><lastmod>2026-12-01</lastmod><priority>0.4</priority></url>
+  <url><loc>https://qazwsx1666-hash.github.io/terms.html</loc><lastmod>2026-12-01</lastmod><priority>0.4</priority></url>
   <!-- 금융 계산기 -->
   <url><loc>https://qazwsx1666-hash.github.io/finance-tools/</loc><lastmod>2026-11-29</lastmod><priority>1.0</priority></url>
   <url><loc>https://qazwsx1666-hash.github.io/finance-tools/savings.html</loc><lastmod>2026-11-29</lastmod><priority>0.9</priority></url>
@@ -69,7 +83,7 @@
   <url><loc>https://qazwsx1666-hash.github.io/health-calc/water.html</loc><lastmod>2026-11-25</lastmod><priority>0.9</priority></url>
   <url><loc>https://qazwsx1666-hash.github.io/health-calc/privacy.html</loc><lastmod>2026-11-25</lastmod><priority>0.3</priority></url>
   <!-- 생활 준비물 큐레이션 -->
-  <url><loc>https://qazwsx1666-hash.github.io/picks/</loc><lastmod>2026-11-26</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://qazwsx1666-hash.github.io/picks/</loc><lastmod>2026-12-01</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://qazwsx1666-hash.github.io/picks/yearend-tax.html</loc><lastmod>2026-11-26</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://qazwsx1666-hash.github.io/picks/start-alone.html</loc><lastmod>2026-11-26</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://qazwsx1666-hash.github.io/about-affiliate.html</loc><lastmod>2026-11-25</lastmod><priority>0.3</priority></url>
