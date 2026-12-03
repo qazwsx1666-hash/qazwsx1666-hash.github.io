@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "site": "https://qazwsx1666-hash.github.io/",
-  "updated_at": "2026-11-30T10:17:15+09:00",
+  "updated_at": "2026-12-03T10:24:06+09:00",
   "updated_by": "10:00 색인 점검 회차",
   "ga4": {
     "connected": true,
@@ -13,7 +13,7 @@
     "tag_installed_at": "2026-11-25T23:57:16+09:00",
     "data_status": "collecting",
     "data_status_label": "수집 중",
-    "data_note": "2026-11-30 10:14 GA4에서 전일·최근 7일 수치를 확인했습니다. 전일(11-29) 활성 사용자 2명·이벤트 18·조회수 6(전일 대비 사용자 -66.7%, 이벤트 -73.5%, 조회수 -79.3%). 최근 7일(11-23~11-29) 조회수 127·활성 사용자 38·이벤트 322·세션 51, 활성 사용자당 조회수 3.34·평균 참여 시간 27초. 국가는 한국 18·미국 18·독일 1, 시/군/구는 Boardman 12·서울 11·인천 4로 미국 데이터센터 대역이 여전히 섞여 있습니다. Search Console 연동 '쿼리' 리포트는 28일 범위에서도 0클릭·0노출로 아직 데이터가 없습니다.",
+    "data_note": "2026-12-03 10:25 GA4 확인. 전일(12-02) 활성 사용자 3명·조회수 3·이벤트 12·세션 1·평균 참여 20초(한국 3, 인천·서울·수원 각 1). 최근 7일(11-26~12-02) 활성 사용자 58·조회수 184·이벤트 467·세션 74, 사용자당 세션 0.53·평균 참여 45초. 국가는 한국 38·미국 19·독일 1, 도시는 서울 18·Boardman 12·인천 7·고양 2로 미국 데이터센터 대역이 여전히 섞여 있습니다. Search Console 연동 '쿼리' 리포트에 첫 데이터가 들어왔습니다 — 7일 범위 쿼리 '주방 꿀템' 1건, 노출 1·클릭 0·평균 순위 16.00.",
     "report_url": "https://analytics.google.com/analytics/web/",
     "channels": [
       {
@@ -29,47 +29,39 @@
         "users": 1
       }
     ],
-    "keywords": [],
+    "keywords": [
+      {
+        "query": "주방 꿀템",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": "0%",
+        "position": 16.0
+      }
+    ],
     "pages": [
       {
         "path": "/",
-        "views": 45
+        "views": 57
+      },
+      {
+        "path": "/picks/",
+        "views": 16
+      },
+      {
+        "path": "/picks/winter-home.html",
+        "views": 10
       },
       {
         "path": "/play/",
         "views": 10
       },
       {
-        "path": "/picks/",
-        "views": 9
-      },
-      {
         "path": "/picks/kitchen-living.html",
-        "views": 7
-      },
-      {
-        "path": "/calc/",
-        "views": 6
-      },
-      {
-        "path": "/picks/health-diet.html",
-        "views": 6
-      },
-      {
-        "path": "/picks/winter-home.html",
-        "views": 6
+        "views": 8
       },
       {
         "path": "/finance-tools/",
-        "views": 5
-      },
-      {
-        "path": "/fortune-life/lotto.html",
-        "views": 5
-      },
-      {
-        "path": "/picks/gift-outdoor.html",
-        "views": 5
+        "views": 7
       }
     ],
     "referrers": [
@@ -99,49 +91,50 @@
       }
     ],
     "realtime_verified_at": "2026-11-26T00:06:46+09:00",
-    "last_checked_at": "2026-11-30T10:14:00+09:00",
-    "channels_note": "세션수 기준(11-23~11-29). 사용자수가 아닙니다."
+    "last_checked_at": "2026-12-03T10:25:00+09:00",
+    "channels_note": "직전 11-30 확인값 유지(세션수 기준 11-23~11-29). 12-03 회차에는 채널별 세션 리포트를 열지 않았습니다.",
+    "pages_note": "11-26~12-02 조회수. GA4 '페이지 제목' 기준 값을 경로로 매핑(홈 45+구 타이틀 12=57)"
   },
   "counters": {
     "source": "countapi.mileshilliard.com (visitor-stats.js 브라우저 카운터)",
     "note": "브라우저당 하루 1회 집계. 같은 사람이 여러 섹션을 보면 섹션 수만큼 중복 집계됩니다.",
-    "date": "20261130",
-    "fetched_at": "2026-11-30T10:17:15+09:00",
+    "date": "20261203",
+    "fetched_at": "2026-12-03T10:24:06+09:00",
     "sections": {
       "root": {
         "label": "포털 홈",
-        "today": 2,
-        "total": 141
+        "today": 30,
+        "total": 199
       },
       "invest": {
         "label": "재테크 계산기",
         "today": 0,
-        "total": 19
+        "total": 30
       },
       "career": {
         "label": "직장·연봉 계산기",
         "today": 0,
-        "total": 20
+        "total": 31
       },
       "health": {
         "label": "건강 계산기",
         "today": 0,
-        "total": 28
+        "total": 38
       },
       "tax": {
         "label": "세금 계산기",
         "today": 0,
-        "total": 12
+        "total": 26
       },
       "fortune": {
         "label": "운세·사주",
         "today": 0,
-        "total": 9
+        "total": 13
       },
       "viral": {
         "label": "심리테스트",
-        "today": 10,
-        "total": 61
+        "today": 0,
+        "total": 65
       }
     },
     "history": [
@@ -204,29 +197,49 @@
         "tax": 0,
         "fortune": 0,
         "viral": 10
+      },
+      {
+        "date": "20261202",
+        "root": 7,
+        "invest": 4,
+        "career": 4,
+        "health": 3,
+        "tax": 2,
+        "fortune": 2,
+        "viral": 0
+      },
+      {
+        "date": "20261203",
+        "root": 30,
+        "invest": 0,
+        "career": 0,
+        "health": 0,
+        "tax": 0,
+        "fortune": 0,
+        "viral": 0
       }
     ]
   },
   "indexing": {
-    "total_urls": 64,
-    "total_urls_note": "루트 사이트맵(sitemap.xml) 기준 61 URL — /finance-tools/ 7개 포함",
+    "total_urls": 77,
+    "total_urls_note": "루트 사이트맵(sitemap.xml) 기준 77 URL — /finance-tools/ 7개 포함. 12-01 신규 13개(/guides/ 허브+가이드 6편, about·editorial·contact·changelog·privacy·terms) 반영",
     "google": {
-      "indexed": 51,
-      "explored_valid": 29,
+      "indexed": 53,
+      "explored_valid": 31,
       "explored_invalid": 0,
-      "sitemap_status": "가져올 수 없음(11-30 재제출·마지막 읽은 날짜 2026.11.30·발견 0)",
+      "sitemap_status": "가져올 수 없음(12-03 재제출·마지막 읽은 날짜 2026.12.3·발견 0)",
       "clicks": 0,
-      "checked_at": "2026-11-30"
+      "checked_at": "2026-12-03"
     },
     "naver": {
       "collected": 51,
       "errors": 0,
       "restricted": 1,
-      "status": "사이트맵 등록됨 · HTTPS 리다이렉션 정상 · 사이트 진단(최근 업데이트 11-28) 색인 0·수집제한 1·색인제외 0·SEO 0. 수집제한 1건은 favicon.ico HTTP 400(11-24 04:55 갱신분)이며 실제 파일은 HTTP 200(16,861 bytes, image/vnd.microsoft.icon) 확인 — 진단 데이터가 아직 갱신되지 않음. 수집 완료 일별 차트(11-30 갱신): 11.24 51 · 11.27 2 · 11.28 2 · 11.29 1 · 11.30 0, 제한 0. 11-30 10:12 신규 3건(spending-type·mental-battery·aura-type) 웹 페이지 수집 요청 접수.",
-      "checked_at": "2026-11-30"
+      "status": "사이트맵 등록됨 · HTTPS 리다이렉션 정상 · 사이트 진단(최근 업데이트 2026-12-01) 색인 0·수집제한 1·색인제외 0·SEO 0. 수집 제한 1건은 favicon.ico HTTP 400(11-24 04:55 갱신분)이며 실제 파일은 HTTP 200 확인 — 진단 데이터 미반영 상태 유지. 수집 현황 최근 업데이트 2026-12-03(완료 차트 11.19 51 급증 후 일 0~2건, 제한 0). 12-03 10:20 신규 3건(/guides/·guides/yearend-tax-prep·first-salary-plan) 웹 페이지 수집 요청 접수.",
+      "checked_at": "2026-12-03"
     },
-    "requested_total": 59,
-    "requested_note": "구글 색인 생성 요청 누적 59건 (11-22 3 · 11-23 7 · 11-24 11 · 11-25 12 · 11-27 11 · 11-28 12 · 11-30 3). 11-30 회차에 11-29 신규 바이럴 테스트 3종을 요청해 대기열 0건. /viral-test/ 허브는 이미 색인됨."
+    "requested_total": 70,
+    "requested_note": "구글 색인 생성 요청 누적 70건 (11-22 3 · 11-23 7 · 11-24 11 · 11-25 12 · 11-27 11 · 11-28 12 · 11-30 3 · 12-03 11). 12-03 회차에 신규 13개 중 11건 성공(가이드 7 + about·editorial·contact·changelog), privacy.html에서 일일 할당량 초과 → privacy·terms는 다음 회차 이월."
   },
   "monetization": {
     "blog": {
@@ -234,8 +247,8 @@
       "url": "https://blog.naver.com/speakdiscount",
       "account": "teaman1666 / TYPE A",
       "post_count": 45,
-      "visitors": 8,
-      "visitors_note": "네이버 블로그 통계 기준 전일(11-29) 순방문자 8명 · 조회수 8 · 공감 8 · 댓글 1 · 이웃증감 0. 유입은 네이버 통합검색 모바일 71.43%, 네이버 메인 모바일 홈판 14.29%, 네이버 블로그검색 모바일 14.29%. 검색어는 아파트 경매 대출 한도, 아파트 경매시 대출 방법, 오늘이벤트댓글 퀴즈 설문조사, 이벤트 찾기, 자취방 짐 체크리스트(각 14.29%).",
+      "visitors": 16,
+      "visitors_note": "네이버 블로그 통계 기준 전일(12-02) 순방문자 16명 · 조회수 17 · 공감 0 · 댓글 0 · 이웃증감 0. 유입은 네이버 통합검색 모바일 35.71%, 네이버 블로그 모바일 28.57%, 네이버 블로그검색 모바일 21.43%, 네이버 블로그검색 PC 7.14%, 네이버 통합검색 PC 7.14%. 검색어는 2026 최저급여 실수령액, 경품당첨문구, 무료응모 이벤트, 설문 퀴즈 응모, 자취 가전 체크리스트(각 7.14%).",
       "posts": [
         {
           "title": "2026년 연말정산 환급금 미리 계산하는 법, 놓치기 쉬운 공제 체크리스트",
