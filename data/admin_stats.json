@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "site": "https://qazwsx1666-hash.github.io/",
-  "updated_at": "2026-12-03T10:24:06+09:00",
+  "updated_at": "2026-12-04T10:39:46+09:00",
   "updated_by": "10:00 색인 점검 회차",
   "ga4": {
     "connected": true,
@@ -13,25 +13,30 @@
     "tag_installed_at": "2026-11-25T23:57:16+09:00",
     "data_status": "collecting",
     "data_status_label": "수집 중",
-    "data_note": "2026-12-03 10:25 GA4 확인. 전일(12-02) 활성 사용자 3명·조회수 3·이벤트 12·세션 1·평균 참여 20초(한국 3, 인천·서울·수원 각 1). 최근 7일(11-26~12-02) 활성 사용자 58·조회수 184·이벤트 467·세션 74, 사용자당 세션 0.53·평균 참여 45초. 국가는 한국 38·미국 19·독일 1, 도시는 서울 18·Boardman 12·인천 7·고양 2로 미국 데이터센터 대역이 여전히 섞여 있습니다. Search Console 연동 '쿼리' 리포트에 첫 데이터가 들어왔습니다 — 7일 범위 쿼리 '주방 꿀템' 1건, 노출 1·클릭 0·평균 순위 16.00.",
+    "data_note": "2026-12-04 10:40 GA4 확인. 전일(12-03) 활성 사용자 2명·조회수 3·이벤트 11·세션 3(session_start 기준, 사용자당 참여 세션 0.5) · 평균 참여 세션 20초/사용자 30초. 국가는 한국 1·미국 1, 도시는 인천 1, 언어 영어 2. 최근 7일(11-27~12-03) 활성 사용자 37(한국 32·미국 4·독일 1)·조회수 54·이벤트 269·세션 41, 사용자당 참여 세션 0.54·평균 사용자 참여 1분 10초·평균 세션 참여 1분 3초. 채널은 Direct 22·Organic Social 10·Organic Search 9(Referral 0). 세션 소스에 daum/organic 9가 처음 잡혔습니다(다음 검색 유입). Search Console '쿼리'는 7일 범위에서 여전히 '주방 꿀템' 1건(노출 1·클릭 0·평균 순위 16.00). 페이지 조회수 상위는 홈 26(현재 타이틀 14 + 구 타이틀 12)·/picks/ 13·/play/ 7·picks/winter-home 5·picks/kitchen-living 2·/finance-tools/ 1.",
     "report_url": "https://analytics.google.com/analytics/web/",
     "channels": [
       {
         "name": "Direct",
-        "users": 41
+        "users": 22
       },
       {
         "name": "Organic Social",
+        "users": 10
+      },
+      {
+        "name": "Organic Search",
         "users": 9
       },
       {
         "name": "Referral",
-        "users": 1
+        "users": 0
       }
     ],
     "keywords": [
       {
-        "query": "주방 꿀템",
+        "term": "주방 꿀템",
+        "users": 1,
         "clicks": 0,
         "impressions": 1,
         "ctr": "0%",
@@ -41,70 +46,66 @@
     "pages": [
       {
         "path": "/",
-        "views": 57
+        "views": 26
       },
       {
         "path": "/picks/",
-        "views": 16
-      },
-      {
-        "path": "/picks/winter-home.html",
-        "views": 10
+        "views": 13
       },
       {
         "path": "/play/",
-        "views": 10
+        "views": 7
+      },
+      {
+        "path": "/picks/winter-home.html",
+        "views": 5
       },
       {
         "path": "/picks/kitchen-living.html",
-        "views": 8
+        "views": 2
       },
       {
         "path": "/finance-tools/",
-        "views": 7
+        "views": 1
       }
     ],
     "referrers": [
       {
         "name": "(direct)",
-        "users": 41
+        "users": 22
+      },
+      {
+        "name": "daum",
+        "users": 9
       },
       {
         "name": "ig",
-        "users": 4
+        "users": 7
       },
       {
-        "name": "facebook.com",
-        "users": 3
-      },
-      {
-        "name": "affiliate-admin.coupang.net",
-        "users": 1
+        "name": "m.blog.naver.com",
+        "users": 2
       },
       {
         "name": "blog.naver.com",
         "users": 1
-      },
-      {
-        "name": "m.facebook.com",
-        "users": 1
       }
     ],
     "realtime_verified_at": "2026-11-26T00:06:46+09:00",
-    "last_checked_at": "2026-12-03T10:25:00+09:00",
-    "channels_note": "직전 11-30 확인값 유지(세션수 기준 11-23~11-29). 12-03 회차에는 채널별 세션 리포트를 열지 않았습니다.",
-    "pages_note": "11-26~12-02 조회수. GA4 '페이지 제목' 기준 값을 경로로 매핑(홈 45+구 타이틀 12=57)"
+    "last_checked_at": "2026-12-04T10:40:00+09:00",
+    "channels_note": "11-27~12-03 세션수 기준(GA4 홈 '세션 기본 채널 그룹'). 12-04 회차에 채널별 세션 리포트를 직접 확인.",
+    "pages_note": "11-27~12-03 조회수(GA4 '페이지 제목' 기준을 경로로 매핑, 홈 14+구 타이틀 12=26)"
   },
   "counters": {
     "source": "countapi.mileshilliard.com (visitor-stats.js 브라우저 카운터)",
     "note": "브라우저당 하루 1회 집계. 같은 사람이 여러 섹션을 보면 섹션 수만큼 중복 집계됩니다.",
-    "date": "20261203",
-    "fetched_at": "2026-12-03T10:24:06+09:00",
+    "date": "20261204",
+    "fetched_at": "2026-12-04T10:39:46+09:00",
     "sections": {
       "root": {
         "label": "포털 홈",
-        "today": 30,
-        "total": 199
+        "today": 8,
+        "total": 206
       },
       "invest": {
         "label": "재테크 계산기",
@@ -210,7 +211,17 @@
       },
       {
         "date": "20261203",
-        "root": 30,
+        "root": 32,
+        "invest": 0,
+        "career": 0,
+        "health": 0,
+        "tax": 0,
+        "fortune": 0,
+        "viral": 0
+      },
+      {
+        "date": "20261204",
+        "root": 8,
         "invest": 0,
         "career": 0,
         "health": 0,
@@ -224,22 +235,22 @@
     "total_urls": 77,
     "total_urls_note": "루트 사이트맵(sitemap.xml) 기준 77 URL — /finance-tools/ 7개 포함. 12-01 신규 13개(/guides/ 허브+가이드 6편, about·editorial·contact·changelog·privacy·terms) 반영",
     "google": {
-      "indexed": 53,
-      "explored_valid": 31,
+      "indexed": 60,
+      "explored_valid": 38,
       "explored_invalid": 0,
-      "sitemap_status": "가져올 수 없음(12-03 재제출·마지막 읽은 날짜 2026.12.3·발견 0)",
+      "sitemap_status": "가져올 수 없음(12-04 재제출·마지막 읽은 날짜 2026.12.4·발견 0)",
       "clicks": 0,
-      "checked_at": "2026-12-03"
+      "checked_at": "2026-12-04"
     },
     "naver": {
       "collected": 51,
       "errors": 0,
       "restricted": 1,
-      "status": "사이트맵 등록됨 · HTTPS 리다이렉션 정상 · 사이트 진단(최근 업데이트 2026-12-01) 색인 0·수집제한 1·색인제외 0·SEO 0. 수집 제한 1건은 favicon.ico HTTP 400(11-24 04:55 갱신분)이며 실제 파일은 HTTP 200 확인 — 진단 데이터 미반영 상태 유지. 수집 현황 최근 업데이트 2026-12-03(완료 차트 11.19 51 급증 후 일 0~2건, 제한 0). 12-03 10:20 신규 3건(/guides/·guides/yearend-tax-prep·first-salary-plan) 웹 페이지 수집 요청 접수.",
-      "checked_at": "2026-12-03"
+      "status": "사이트맵 등록됨 · HTTPS 리다이렉션 정상 · 사이트 진단(최근 업데이트 2026-12-01) 색인 0·수집제한 1·색인제외 0·SEO 0. 수집 제한 1건은 favicon.ico HTTP 400(11-24 04:55 갱신분)이며 실제 파일은 HTTP 200 확인 — 진단 데이터 미반영 상태 유지. 수집 현황 최근 업데이트 2026-12-03(완료 차트 11.19 51 급증 후 일 0~2건, 제한 0). 12-03 10:20 신규 3건(/guides/·guides/yearend-tax-prep·first-salary-plan) 웹 페이지 수집 요청 접수. | 2026-12-04 회차는 네이버 로그인이 풀려 영수증 캡차가 떠 수집 현황·진단·수집 요청을 점검하지 못했습니다(수치는 12-03 값 유지).",
+      "checked_at": "2026-12-04"
     },
-    "requested_total": 70,
-    "requested_note": "구글 색인 생성 요청 누적 70건 (11-22 3 · 11-23 7 · 11-24 11 · 11-25 12 · 11-27 11 · 11-28 12 · 11-30 3 · 12-03 11). 12-03 회차에 신규 13개 중 11건 성공(가이드 7 + about·editorial·contact·changelog), privacy.html에서 일일 할당량 초과 → privacy·terms는 다음 회차 이월."
+    "requested_total": 72,
+    "requested_note": "구글 색인 생성 요청 누적 72건 (11-22 3 · 11-23 7 · 11-24 11 · 11-25 12 · 11-27 11 · 11-28 12 · 11-30 3 · 12-03 11 · 12-04 2). 12-04 회차는 이월분 privacy.html·terms.html 2건을 요청해 미요청 URL 0건이 되었습니다(할당량 초과 없음)."
   },
   "monetization": {
     "blog": {
