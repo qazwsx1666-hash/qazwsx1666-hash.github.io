@@ -806,8 +806,22 @@
 
     // 크몽
     var k = m.kmong || {};
-    item('🛒', '크몽 #' + (k.id || '—'), k.url || null, k.status || '—', 'wait',
-      (k.title ? k.title + ' · ' : '') + (k.price ? '<b>' + fmt(k.price) + '원</b> · ' : '') + (k.status_note || ''));
+    var kgigs = el('ul', 'posts');
+    var kgigsList = k.products || (k.id ? [{ id: k.id, title: k.title, price: k.price, url: k.url }] : []);
+    kgigsList.forEach(function (p) {
+      var li = el('li');
+      li.appendChild(el('span', 'cat', '#' + (p.id || '—')));
+      var a = el('a', null, p.title || '상품');
+      a.href = p.url || k.shop_url || '#';
+      a.target = '_blank';
+      a.rel = 'noopener';
+      li.appendChild(a);
+      if (p.price) li.appendChild(document.createTextNode(' · ' + fmt(p.price) + '원'));
+      kgigs.appendChild(li);
+    });
+    item('🛒', '크몽 디지털 자료' + (kgigsList.length ? ' ' + kgigsList.length + '종' : ''),
+      k.shop_url || (kgigsList[0] && kgigsList[0].url) || null, k.status || '—',
+      kgigsList.length ? 'good' : 'wait', (k.status_note || ''), kgigsList.length ? kgigs : null);
 
     // 리틀리
     var l = m.littly || {};

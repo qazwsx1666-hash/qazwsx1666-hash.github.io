@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "site": "https://qazwsx1666-hash.github.io/",
-  "updated_at": "2026-12-05T10:27:55+09:00",
-  "updated_by": "10:00 색인 점검 회차",
+  "updated_at": "2026-12-05T11:52:00+09:00",
+  "updated_by": "크몽 디지털 자료 4종 사이트 연동",
   "ga4": {
     "connected": true,
     "account": "qazwsx1666",
@@ -302,12 +302,50 @@
       ]
     },
     "kmong": {
-      "id": "879074",
-      "title": "아파트 경매 권리분석 수익률 계산기 (엑셀+가이드)",
-      "price": 19000,
-      "status": "심사 중 (승인 전)",
-      "status_note": "2026-11-25 22:36 제출 · 영업일 7일 이내 결과",
-      "url": "https://kmong.com/gig/879074"
+      "status": "4종 모두 승인 완료 · 사이트 연동 완료",
+      "status_note": "2026-12-05 11:50 4종 상품 페이지 HTTP 200·구매하기 노출 확인. /picks/#digital·/calc/·/finance-tools/·/guides/(집 살 때·예적금)·/career-tools/에 링크 삽입 후 배포 완료.",
+      "shop_url": "https://kmong.com/gig/879074",
+      "linked_pages": [
+        "/picks/#digital",
+        "/calc/",
+        "/finance-tools/",
+        "/finance-tools/housing.html",
+        "/finance-tools/refinance.html",
+        "/guides/",
+        "/guides/home-purchase-cost.html",
+        "/guides/deposit-rate-compare.html",
+        "/career-tools/"
+      ],
+      "products": [
+        {
+          "id": "879074",
+          "title": "아파트 경매 권리분석 수익률 계산기 (엑셀+가이드)",
+          "price": 19000,
+          "url": "https://kmong.com/gig/879074",
+          "status": "판매 중"
+        },
+        {
+          "id": "879817",
+          "title": "전세 보증금 지키기 + 버팀목·디딤돌 한도 계산기",
+          "price": 20000,
+          "url": "https://kmong.com/gig/879817",
+          "status": "판매 중"
+        },
+        {
+          "id": "879829",
+          "title": "공공분양 청약 당첨법 + 가점 계산기 (엑셀+PDF)",
+          "price": 13000,
+          "url": "https://kmong.com/gig/879829",
+          "status": "판매 중"
+        },
+        {
+          "id": "879837",
+          "title": "공모전 지원금 실전 워크북 (전자책+엑셀)",
+          "price": 13000,
+          "url": "https://kmong.com/gig/879837",
+          "status": "판매 중"
+        }
+      ]
     },
     "littly": {
       "url": "https://litt.ly/speakdiscount",

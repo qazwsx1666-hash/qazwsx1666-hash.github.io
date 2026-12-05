@@ -1,0 +1,68 @@
+/* 디지털 자료(크몽) 모듈 — 계산기·가이드 페이지 공용. 2026-12-05 신설 */
+.digi{
+  background:#fff;
+  border:1px solid var(--line, rgba(15,23,42,.08));
+  border-radius:16px;
+  padding:20px 20px 16px;
+  margin:0 0 18px;
+}
+.digi-eyebrow{
+  margin:0 0 5px;
+  font-size:10px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;
+  color:#17357d;
+}
+.digi-head h2{
+  margin:0;
+  font-size:16.5px;font-weight:700;letter-spacing:-.025em;line-height:1.35;
+  color:var(--ink, #0b1220);
+}
+.digi-lead{
+  margin:6px 0 14px;
+  font-size:12.5px;line-height:1.7;color:var(--ink-3, #7a8494);
+}
+.digi-grid{display:grid;gap:9px}
+@media (min-width:680px){
+  .digi-grid{grid-template-columns:1fr 1fr}
+  .digi-grid.digi-one{grid-template-columns:1fr}
+}
+.digi-card{
+  display:flex;flex-direction:column;gap:5px;
+  padding:14px 15px 12px;
+  border:1px solid var(--line, rgba(15,23,42,.08));
+  border-radius:12px;
+  background:#fff;
+  text-decoration:none;border-bottom:1px solid var(--line, rgba(15,23,42,.08));
+  transition:border-color .16s ease, box-shadow .16s ease, transform .16s ease;
+}
+.digi-card:hover{
+  border-color:var(--line-strong, rgba(15,23,42,.16));
+  box-shadow:0 8px 22px rgba(11,18,32,.06);
+  transform:translateY(-1px);
+}
+.digi-tag{
+  font-size:10px;font-weight:700;letter-spacing:.04em;color:#17357d;
+}
+.digi-card .digi-name{
+  display:block;
+  font-size:13.5px;font-weight:700;letter-spacing:-.02em;line-height:1.45;
+  color:var(--ink, #0b1220);
+}
+.digi-ds{
+  display:block;
+  font-size:11.5px;line-height:1.65;color:var(--ink-3, #7a8494);
+}
+.digi-meta{
+  margin-top:auto;padding-top:8px;
+  display:flex;align-items:baseline;justify-content:space-between;gap:8px;
+  font-size:11px;color:#9aa3b2;
+}
+.digi-price{font-size:13px;font-weight:700;color:var(--ink, #0b1220);letter-spacing:-.01em}
+.digi-go{font-size:11px;font-weight:600;color:#17357d;white-space:nowrap}
+.digi-note{
+  margin:12px 0 0;font-size:11px;line-height:1.65;color:#9aa3b2;
+}
+.digi-note a{color:var(--ink-3, #7a8494);font-weight:600;text-decoration:underline;text-underline-offset:2px}
+@media (max-width:560px){
+  .digi{padding:17px 15px 13px;border-radius:14px}
+  .digi-head h2{font-size:15px}
+}
