@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "site": "https://qazwsx1666-hash.github.io/",
-  "updated_at": "2026-12-05T11:52:00+09:00",
-  "updated_by": "크몽 디지털 자료 4종 사이트 연동",
+  "updated_at": "2026-12-06T10:13:15+09:00",
+  "updated_by": "10:00 색인 점검 회차 (2026-12-06)",
   "ga4": {
     "connected": true,
     "account": "qazwsx1666",
@@ -13,12 +13,12 @@
     "tag_installed_at": "2026-11-25T23:57:16+09:00",
     "data_status": "collecting",
     "data_status_label": "수집 중",
-    "data_note": "2026-12-05 10:30 GA4 확인. 전일(12-04) 활성 사용자 2명·조회수 3·이벤트 10(page_view 3·first_visit 2·session_start 2·user_engagement 2·scroll 1)·세션 2·사용자당 이벤트 5.00·평균 참여 30초. 페이지는 /changelog.html·/picks/·/tax-tools/yearend-tax.html 각 1회. 최근 7일(11-28~12-04) 활성 사용자 33(한국 31·미국 2)·조회수 98·이벤트 252·세션 37, 사용자당 참여 세션 0.58·평균 사용자 참여 1분 17초·평균 세션 참여 1분 08초. 채널(Direct 18·Organic Search 10·Organic Social 9·Referral 0). 세션 소스 (direct) 18·daum/organic 10·ig/social 6·m.blog.naver.com 2·blog.naver.com 1 — 다음 검색 유입이 9→10으로 이어짐. Search Console '쿼리'는 28일 범위(11-07~12-04)에서도 여전히 '주방 꿀템' 1건뿐(노출 1·클릭 0·CTR 0%·평균 순위 16.00). 페이지 조회수 상위는 홈 22·/picks/ 13·/play/ 10·/finance-tools/salary.html 5·/fortune-life/lotto.html 5·/picks/winter-home.html 5.",
+    "data_note": "2026-12-06 10:35 GA4 확인. 전일(12-05) 활성 사용자 2·조회수 13·이벤트 37·세션 2, 사용자당 조회수 6.50·평균 참여 4분 24초. 채널은 Direct 2(100%)·Organic Search 0. 페이지는 /finance-tools/housing.html 4·/picks/ 3·/finance-tools/salary.html 2·/calc/ 1·/career-tools/ 1·/finance-tools/ 1·/guides/ 1. 최근 7일(11-29~12-05) 조회수 82·활성 사용자 28·이벤트 221·세션 33, 사용자당 조회수 2.93·평균 참여 1분 27초. 채널 세션 Direct 14·Organic Search 10·Organic Social 9·Referral 0. 세션 소스 (direct) 14·daum/organic 10·ig/social 6·m.blog.naver.com 2·blog.naver.com 1. 첫 사용자 소스 direct 10·daum 10·ig 5·m.blog.naver.com 2·blog.naver.com 1. 국가 한국 26·미국 2(서울 9·인천 7·고양 2). Search Console '쿼리'는 28일 범위(11-08~12-05)에서도 '주방 꿀템' 1건뿐(노출 1·클릭 0·CTR 0%·평균 순위 16.00).",
     "report_url": "https://analytics.google.com/analytics/web/",
     "channels": [
       {
         "name": "Direct",
-        "users": 18
+        "users": 14
       },
       {
         "name": "Organic Search",
@@ -46,30 +46,30 @@
     "pages": [
       {
         "path": "/",
-        "views": 22
+        "views": 14
       },
       {
         "path": "/picks/",
         "views": 13
       },
       {
-        "path": "/play/",
-        "views": 10
-      },
-      {
         "path": "/finance-tools/salary.html",
-        "views": 5
+        "views": 7
       },
       {
-        "path": "/fortune-life/lotto.html",
+        "path": "/finance-tools/housing.html",
         "views": 5
       },
       {
         "path": "/picks/winter-home.html",
-        "views": 5
+        "views": 4
       },
       {
-        "path": "/fortune-life/today-fortune.html",
+        "path": "/finance-tools/",
+        "views": 3
+      },
+      {
+        "path": "/play/",
         "views": 3
       },
       {
@@ -77,7 +77,7 @@
         "views": 3
       },
       {
-        "path": "/finance-tools/",
+        "path": "/calc/",
         "views": 2
       },
       {
@@ -88,7 +88,7 @@
     "referrers": [
       {
         "name": "(direct)",
-        "users": 18
+        "users": 14
       },
       {
         "name": "daum",
@@ -108,40 +108,40 @@
       }
     ],
     "realtime_verified_at": "2026-11-26T00:06:46+09:00",
-    "last_checked_at": "2026-12-05T10:28:06+09:00",
-    "channels_note": "11-28~12-04 세션수 기준(GA4 홈 '세션 기본 채널 그룹', 합계 37). 12-05 회차에 채널별 세션 리포트를 직접 확인.",
-    "pages_note": "11-28~12-04 조회수(GA4 '페이지 및 화면 > 페이지 경로', 합계 98)"
+    "last_checked_at": "2026-12-06T10:35:00+09:00",
+    "channels_note": "11-29~12-05 세션수 기준(GA4 홈 '세션 기본 채널 그룹', 합계 33). 12-06 회차에 채널별로 직접 확인.",
+    "pages_note": "11-29~12-05 조회수(GA4 '페이지 및 화면 > 페이지 경로', 합계 82). 상위 10개만 기재."
   },
   "counters": {
     "source": "countapi.mileshilliard.com (visitor-stats.js 브라우저 카운터)",
     "note": "브라우저당 하루 1회 집계. 같은 사람이 여러 섹션을 보면 섹션 수만큼 중복 집계됩니다.",
-    "date": "20261205",
-    "fetched_at": "2026-12-05T10:27:55+09:00",
+    "date": "20261206",
+    "fetched_at": "2026-12-06T10:13:15+09:00",
     "sections": {
       "root": {
         "label": "포털 홈",
-        "today": 1,
-        "total": 207
+        "today": 0,
+        "total": 209
       },
       "invest": {
         "label": "재테크 계산기",
         "today": 0,
-        "total": 30
+        "total": 31
       },
       "career": {
         "label": "직장·연봉 계산기",
         "today": 0,
-        "total": 31
+        "total": 33
       },
       "health": {
         "label": "건강 계산기",
         "today": 0,
-        "total": 38
+        "total": 39
       },
       "tax": {
         "label": "세금 계산기",
         "today": 0,
-        "total": 28
+        "total": 29
       },
       "fortune": {
         "label": "운세·사주",
@@ -247,7 +247,17 @@
       },
       {
         "date": "20261205",
-        "root": 1,
+        "root": 3,
+        "invest": 1,
+        "career": 2,
+        "health": 1,
+        "tax": 1,
+        "fortune": 0,
+        "viral": 0
+      },
+      {
+        "date": "20261206",
+        "root": 0,
         "invest": 0,
         "career": 0,
         "health": 0,
@@ -264,16 +274,16 @@
       "indexed": 61,
       "explored_valid": 39,
       "explored_invalid": 0,
-      "sitemap_status": "가져올 수 없음(12-05 재제출·마지막 읽은 날짜 2026.12.5·발견 0)",
+      "sitemap_status": "가져올 수 없음(12-06 재제출·마지막 읽은 날짜 2026.12.6·발견 0)",
       "clicks": 0,
-      "checked_at": "2026-12-05"
+      "checked_at": "2026-12-06"
     },
     "naver": {
       "collected": 51,
       "errors": 0,
       "restricted": 1,
-      "status": "사이트맵 등록됨 · HTTPS 리다이렉션 정상 · 사이트 진단(최근 업데이트 2026-12-01) 색인 0·수집제한 1·색인제외 0·SEO 0. 수집 제한 1건은 favicon.ico HTTP 400(11-24 04:55 갱신분)이며 실제 파일은 HTTP 200 확인 — 진단 데이터 미반영 상태 유지. 수집 현황 최근 업데이트 2026-12-03(완료 차트 11.19 51 급증 후 일 0~2건, 제한 0). 12-03 10:20 신규 3건(/guides/·guides/yearend-tax-prep·first-salary-plan) 웹 페이지 수집 요청 접수. | 2026-12-04 회차는 네이버 로그인이 풀려 영수증 캡차가 떠 수집 현황·진단·수집 요청을 점검하지 못했습니다(수치는 12-03 값 유지). | 2026-12-05 회차도 네이버 로그인이 풀려(nid.naver.com 로그인 화면) 수집 현황·진단·수집 요청·블로그 통계를 점검하지 못했습니다(수치는 12-03/12-04 값 유지).",
-      "checked_at": "2026-12-05"
+      "status": "사이트맵 등록됨 · HTTPS 리다이렉션 정상 · 사이트 진단(최근 업데이트 2026-12-01) 색인 0·수집제한 1·색인제외 0·SEO 0. 수집 제한 1건은 favicon.ico HTTP 400(11-24 04:55 갱신분)이며 실제 파일은 HTTP 200 확인 — 진단 데이터 미반영 상태 유지. 수집 현황 최근 업데이트 2026-12-03(완료 차트 11.19 51 급증 후 일 0~2건, 제한 0). 12-03 10:20 신규 3건(/guides/·guides/yearend-tax-prep·first-salary-plan) 웹 페이지 수집 요청 접수. | 2026-12-04 회차는 네이버 로그인이 풀려 영수증 캡차가 떠 수집 현황·진단·수집 요청을 점검하지 못했습니다(수치는 12-03 값 유지). | 2026-12-05 회차도 네이버 로그인이 풀려(nid.naver.com 로그인 화면) 수집 현황·진단·수집 요청·블로그 통계를 점검하지 못했습니다(수치는 12-03/12-04 값 유지). | 2026-12-06 회차도 searchadvisor.naver.com 접속 시 nid.naver.com 로그인 화면으로 넘어가 수집 현황·사이트 진단·수집 재요청·블로그 통계를 점검하지 못했습니다(로그인·캡차 시도 없이 건너뜀, 수치는 12-03 값 유지).",
+      "checked_at": "2026-12-06"
     },
     "requested_total": 72,
     "requested_note": "구글 색인 생성 요청 누적 72건 (11-22 3 · 11-23 7 · 11-24 11 · 11-25 12 · 11-27 11 · 11-28 12 · 11-30 3 · 12-03 11 · 12-04 2). 12-04 회차는 이월분 privacy.html·terms.html 2건을 요청해 미요청 URL 0건이 되었습니다(할당량 초과 없음)."
