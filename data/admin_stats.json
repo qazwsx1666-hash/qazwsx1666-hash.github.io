@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "site": "https://qazwsx1666-hash.github.io/",
-  "updated_at": "2026-12-08T10:22:12+09:00",
-  "updated_by": "10:00 색인 점검 회차 (2026-12-08)",
+  "updated_at": "2026-12-10T10:28:06+09:00",
+  "updated_by": "10:00 색인 점검 회차 (2026-12-10)",
   "ga4": {
     "connected": true,
     "account": "qazwsx1666",
@@ -13,20 +13,20 @@
     "tag_installed_at": "2026-11-25T23:57:16+09:00",
     "data_status": "collecting",
     "data_status_label": "수집 중",
-    "data_note": "2026-12-08 10:20 GA4 확인. 전일(12-07) 활성 사용자 1·조회수 2·이벤트 7·세션 1, 평균 참여 1분 01초. 페이지 /picks/ 1·/picks/gift-outdoor.html 1. 채널 Direct 1·Organic Search 0. 최근 7일(12-01~12-07) 활성 사용자 27·조회수 75·이벤트 201·세션 30, 사용자당 조회수 2.78·평균 참여 1분 22초 (직전 7일 대비 사용자 -37.2%·조회수 -44.0%·이벤트 -42.1%·세션 -46.4%). 채널 세션 Direct 13·Organic Search 11·Organic Social 6·Referral 0. 세션 소스 (direct) 13·daum/organic 10·ig/social 4·m.blog.naver.com 2. 첫 사용자 소스 direct 11·daum 10·ig 3·m.blog.naver.com 2. 국가 한국 25·미국 2(서울 8·인천 7·고양 2·안성 1·부산 1). Search Console '쿼리'는 7일 범위 0건, 28일 범위(11-10~12-07)에서도 '주방 꿀템' 1건뿐(노출 1·클릭 0·CTR 0%·평균 순위 16.00).",
+    "data_note": "2026-12-10 10:20 GA4 확인. 전일(12-09) 활성 사용자 2(-33.3%)·조회수 2(-50.0%)·이벤트 11(-35.3%)·세션 3(0.0%), 사용자당 조회수 1.00·평균 참여 30초. 채널 세션 Organic Social 2·Direct 1. 페이지 /picks/ 1·/tax-tools/acquisition-tax.html 1. 최근 7일(12-03~12-09) 활성 사용자 16·조회수 31·이벤트 109·세션 18, 사용자당 조회수 1.94·평균 참여 1분 09초 (이전 기간 11-26~12-02 대비 사용자 -72.9%·조회수 -83.2%·이벤트 -76.7%·세션 -75.7%). 채널 세션 Direct 11·Organic Social 5·Organic Search 2·Referral 0. 세션 소스 (direct) 11·blog.naver.com 3·daum 1·ig 1·m.blog.naver.com 1. 첫 사용자 소스 direct 11·blog.naver.com 2·daum 1·m.blog.naver.com 1. 국가 한국 14·미국 2(인천 8·서울 3·부산 2). Search Console '쿼리'는 7일 범위 0건, 28일 범위(11-12~12-09)에서도 '주방 꿀템' 1건뿐(노출 1·클릭 0·CTR 0%·평균 순위 16.00). 직전 회차(12-08: 7일 사용자 27·조회수 75·이벤트 201·세션 30)보다 큰 폭 감소 — daum/organic 세션 10→1, Direct 13→11.",
     "report_url": "https://analytics.google.com/analytics/web/",
     "channels": [
       {
         "name": "Direct",
-        "users": 13
-      },
-      {
-        "name": "Organic Search",
         "users": 11
       },
       {
         "name": "Organic Social",
-        "users": 6
+        "users": 5
+      },
+      {
+        "name": "Organic Search",
+        "users": 2
       },
       {
         "name": "Referral",
@@ -46,112 +46,112 @@
     "pages": [
       {
         "path": "/picks/",
-        "views": 13
+        "views": 9
       },
       {
         "path": "/",
-        "views": 11
-      },
-      {
-        "path": "/finance-tools/salary.html",
-        "views": 6
-      },
-      {
-        "path": "/finance-tools/housing.html",
-        "views": 5
-      },
-      {
-        "path": "/picks/winter-home.html",
         "views": 4
       },
       {
-        "path": "/play/",
-        "views": 3
+        "path": "/finance-tools/housing.html",
+        "views": 4
       },
       {
-        "path": "/tax-tools/yearend-tax.html",
-        "views": 3
+        "path": "/finance-tools/salary.html",
+        "views": 2
+      },
+      {
+        "path": "/picks/start-alone.html",
+        "views": 2
       },
       {
         "path": "/calc/",
-        "views": 2
+        "views": 1
       },
       {
-        "path": "/finance-tools/",
-        "views": 2
+        "path": "/career-tools/",
+        "views": 1
       },
       {
-        "path": "/finance-tools/savings.html",
-        "views": 2
+        "path": "/career-tools/salary-hour.html",
+        "views": 1
+      },
+      {
+        "path": "/career-tools/weekly-pay.html",
+        "views": 1
+      },
+      {
+        "path": "/changelog.html",
+        "views": 1
       }
     ],
     "referrers": [
       {
         "name": "(direct)",
-        "users": 14
-      },
-      {
-        "name": "daum",
-        "users": 10
-      },
-      {
-        "name": "ig",
-        "users": 6
-      },
-      {
-        "name": "m.blog.naver.com",
-        "users": 2
+        "users": 11
       },
       {
         "name": "blog.naver.com",
+        "users": 3
+      },
+      {
+        "name": "daum",
+        "users": 1
+      },
+      {
+        "name": "ig",
+        "users": 1
+      },
+      {
+        "name": "m.blog.naver.com",
         "users": 1
       }
     ],
     "realtime_verified_at": "2026-11-26T00:06:46+09:00",
-    "last_checked_at": "2026-12-06T10:35:00+09:00",
-    "channels_note": "11-29~12-05 세션수 기준(GA4 홈 '세션 기본 채널 그룹', 합계 33). 12-06 회차에 채널별로 직접 확인.",
-    "pages_note": "11-29~12-05 조회수(GA4 '페이지 및 화면 > 페이지 경로', 합계 82). 상위 10개만 기재."
+    "last_checked_at": "2026-12-10T10:28:21+09:00",
+    "channels_note": "12-03~12-09 세션수 기준(GA4 홈 '세션 기본 채널 그룹', 합계 18). 12-10 회차 직접 확인.",
+    "pages_note": "12-03~12-09 조회수(GA4 '페이지 및 화면 > 페이지 경로', 합계 31, 15개 경로 중 상위 10개)."
   },
   "counters": {
     "source": "countapi.mileshilliard.com (visitor-stats.js 브라우저 카운터)",
     "note": "브라우저당 하루 1회 집계. 같은 사람이 여러 섹션을 보면 섹션 수만큼 중복 집계됩니다.",
-    "date": "20261208",
-    "fetched_at": "2026-12-08T10:22:12+09:00",
+    "date": "20261210",
+    "fetched_at": "2026-12-10T10:28:06+09:00",
     "sections": {
       "root": {
         "label": "포털 홈",
         "today": 1,
-        "total": 215
+        "total": 226
       },
       "invest": {
         "label": "재테크 계산기",
         "today": 0,
-        "total": 31
+        "total": 35
       },
       "career": {
         "label": "직장·연봉 계산기",
-        "today": 1,
-        "total": 34
+        "today": 0,
+        "total": 39
       },
       "health": {
         "label": "건강 계산기",
         "today": 0,
-        "total": 39
+        "total": 44
       },
       "tax": {
         "label": "세금 계산기",
         "today": 0,
-        "total": 29
+        "total": 34
       },
       "fortune": {
         "label": "운세·사주",
         "today": 0,
-        "total": 13
+        "total": 16
       },
       "viral": {
         "label": "심리테스트",
         "today": 0,
-        "total": 65
+        "total": 66
       }
     },
     "history": [
@@ -284,6 +284,26 @@
         "tax": 0,
         "fortune": 0,
         "viral": 0
+      },
+      {
+        "date": "20261209",
+        "root": 7,
+        "invest": 3,
+        "career": 4,
+        "health": 4,
+        "tax": 4,
+        "fortune": 3,
+        "viral": 1
+      },
+      {
+        "date": "20261210",
+        "root": 1,
+        "invest": 0,
+        "career": 0,
+        "health": 0,
+        "tax": 0,
+        "fortune": 0,
+        "viral": 0
       }
     ]
   },
@@ -292,26 +312,27 @@
     "total_urls_note": "루트 사이트맵(sitemap.xml) 기준 77 URL — /finance-tools/ 7개 포함. 12-01 신규 13개(/guides/ 허브+가이드 6편, about·editorial·contact·changelog·privacy·terms) 반영",
     "google": {
       "indexed": 62,
-      "explored_valid": 38,
+      "explored_valid": 27,
       "explored_invalid": 0,
-      "sitemap_status": "가져올 수 없음 (11-23부터 미해결, 2026.12.6 재제출, 발견 0)",
+      "sitemap_status": "가져올 수 없음 (11-23부터 미해결, 마지막 읽은 날짜 2026.12.6 그대로, 발견 0) — 12-10 재제출·삭제 없이 상태만 확인",
       "clicks": 0,
-      "checked_at": "2026-12-08",
+      "checked_at": "2026-12-10",
       "indexed_card": {
         "indexed": 62,
         "not_indexed": 14,
         "reason": "크롤링됨 - 현재 색인 생성 안 됨",
         "card_updated": "2026-12-04"
       },
-      "https_urls": 56,
-      "https_not_urls": 0
+      "https_urls": 43,
+      "https_not_urls": 0,
+      "urls_note": "HTTPS 보고서 43건(최종 업데이트 2026.12.9), 탐색경로 유효 27건(최종 업데이트 2026.12.8). 색인 카드 62/14는 12-04 갱신분 그대로."
     },
     "naver": {
       "collected": 51,
       "errors": 0,
       "restricted": 1,
       "status": "사이트맵 등록됨 · HTTPS 리다이렉션 정상 · 사이트 진단(최근 업데이트 2026-12-01) 색인 0·수집제한 1·색인제외 0·SEO 0. 수집 제한 1건은 favicon.ico HTTP 400(11-24 04:55 갱신분)이며 실제 파일은 HTTP 200 확인 — 진단 데이터 미반영 상태 유지. 수집 현황 최근 업데이트 2026-12-03(완료 차트 11.19 51 급증 후 일 0~2건, 제한 0). 12-03 10:20 신규 3건(/guides/·guides/yearend-tax-prep·first-salary-plan) 웹 페이지 수집 요청 접수. | 2026-12-04 회차는 네이버 로그인이 풀려 영수증 캡차가 떠 수집 현황·진단·수집 요청을 점검하지 못했습니다(수치는 12-03 값 유지). | 2026-12-05 회차도 네이버 로그인이 풀려(nid.naver.com 로그인 화면) 수집 현황·진단·수집 요청·블로그 통계를 점검하지 못했습니다(수치는 12-03/12-04 값 유지). | 2026-12-06 회차도 searchadvisor.naver.com 접속 시 nid.naver.com 로그인 화면으로 넘어가 수집 현황·사이트 진단·수집 재요청·블로그 통계를 점검하지 못했습니다(로그인·캡차 시도 없이 건너뜀, 수치는 12-03 값 유지).",
-      "checked_at": "2026-12-08"
+      "checked_at": "2026-12-10"
     },
     "requested_total": 72,
     "requested_note": "구글 색인 생성 요청 누적 72건 (11-22 3 · 11-23 7 · 11-24 11 · 11-25 12 · 11-27 11 · 11-28 12 · 11-30 3 · 12-03 11 · 12-04 2). 12-04 회차는 이월분 privacy.html·terms.html 2건을 요청해 미요청 URL 0건이 되었습니다(할당량 초과 없음).",
